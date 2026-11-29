@@ -1,28 +1,43 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29 11:02",
+  "updated_at": "2026-11-29 21:18",
   "seen_raw_keys": [
+    "110月全国煤炭开采和洗选业营业收入增长134%",
+    "2026年夏季全国煤炭交易会",
     "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
+    "iranusedelonmusksstarlinkinattacksonusforceswashingtonpostreports",
+    "lng船货跨境通首轮交易在沪完成贸易及人民币结算模式进一步丰富",
     "opec+facesgrowingpressureasiraqpushesforhigherquota",
+    "pressreleaseupdatesstorageandlngmaps",
     "saudiarabiashiftsvision2030spendingamideconomicandsecuritypressure",
     "theiranwarcouldshatterrisingexpectationsofsurplusoilsupplyincomingmonths",
+    "usdeniesiranclaimsoverussabrahamlincolnstrikeandhormuztolls",
     "usencouragediraqandvenezuelatoleaveopecsourcessay",
+    "zelenskyyurgesustopressureputinquestionstrumpcallingrussianthepresidentafriend",
     "中国石油天然气股份有限公司天津销售分公司2026年12月成品油常态化竞价交易公告",
     "也门胡塞武装称袭击了利雅得机场",
     "也门胡塞武装袭击了沙特阿拉伯的吉赞炼油厂",
+    "产地煤价先稳住了支撑来自哪里",
     "伊朗一名高级军官伊朗正规军在与美国和以色列为期40天的战争中损失了108名地面部队人员另有112人受伤",
     "伊朗伊斯兰革命卫队推出新型无人机",
+    "伊朗曾使用星链为打击美军提供支持",
     "伊朗海军司令伊军事行动最终目标是将美国逐出西亚",
+    "供应扰动托底煤价反弹持续性有待需求验证",
+    "全国首单迎峰度夏气电日交易试点上线",
     "全面履约监管升级重时间任务2027年电煤",
     "全面履约监管升级重时间任务2027年电煤保供中长期合",
+    "关于召开2027年度全国煤炭交易会的通知",
     "关于开展2026年12月安平管道天然气竞价采购交易的公告",
     "关于开展中国石化天然气分公司2026年11月预提无忧交易的通知",
     "关于开展安平管道天然气竞价采购交易的公告",
     "关于开展揭阳城销及揭阳能源2026年12月2027年1月lng运力竞价交易公告",
     "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
+    "商务部上周全国煤炭价格略有回落",
     "国家能源局主要负责人会见伊朗能源部部长",
     "国际法庭驳回阿根廷关于叫停英国在马岛附近石油开采活动的请求",
     "当地时间28日晚间也门胡塞武装发表声明称在过去48小时内针对沙特实施了5次军事行动分别针对沙特首都利雅得的哈立德国王国际机场艾卜哈和海米斯穆谢特两地的雷",
+    "换不起停不得煤炭运销老系统有第三条路",
+    "新疆铁路做好煤炭运输保障群众温暖过冬",
     "有报告称也门附近海域发生武装人员劫持货船事件",
     "沙特领导的联军将对胡塞武装针对平民的每一次袭击作出回应并依据国际人道法及其规则开展行动",
     "沙特领导的联军我们已实施军事反击摧毁为胡塞武装活动提供支持的关键设施",
@@ -1359,6 +1374,516 @@
       "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
       "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
       "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "供应扰动托底煤价，反弹持续性有待需求验证",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-42-258161-1.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "供应扰动支撑煤价，对国内原油影响有限，因未涉及原油价格变动",
+          "detail": "供应扰动支撑煤价，对国内原油影响有限，因未涉及原油价格变动"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "供应扰动支撑煤价，对国内天然气影响有限，因未涉及天然气价格变动",
+          "detail": "供应扰动支撑煤价，对国内天然气影响有限，因未涉及天然气价格变动"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "供应扰动支撑煤价，对国内煤炭影响中，进口煤价差预期上行",
+          "detail": "供应扰动支撑煤价，对国内煤炭影响中，进口煤价差预期上行"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "供应扰动支撑煤价，对国内电力影响中，煤电度电燃料成本上行",
+          "detail": "供应扰动支撑煤价，对国内电力影响中，煤电度电燃料成本上行"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "1-10月全国煤炭开采和洗选业营业收入增长13.4%",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-361-258201-1.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "营业收入增长对原油价格影响有限，无直接联动",
+          "detail": "营业收入增长对原油价格影响有限，无直接联动"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "营业收入增长对天然气价格影响有限，无直接联动",
+          "detail": "营业收入增长对天然气价格影响有限，无直接联动"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "营业收入增长表明煤炭需求旺盛，支撑煤炭价格，数周内对电厂日耗库存和进口煤价差产生",
+          "detail": "营业收入增长表明煤炭需求旺盛，支撑煤炭价格，数周内对电厂日耗库存和进口煤价差产生影响"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭价格上涨推高煤电燃料成本，广东等现货电价可能跟涨，数周内影响",
+          "detail": "煤炭价格上涨推高煤电燃料成本，广东等现货电价可能跟涨，数周内影响"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "新疆铁路做好煤炭运输保障群众温暖过冬",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-39-258195-1.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "铁路运输保障对原油价格影响有限，无直接联动",
+          "detail": "铁路运输保障对原油价格影响有限，无直接联动"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "铁路运输保障对天然气价格影响有限，无直接联动",
+          "detail": "铁路运输保障对天然气价格影响有限，无直接联动"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭运输保障加强，有助于稳定煤炭供应，支撑煤炭价格，数周内对电厂日耗库存和进口煤",
+          "detail": "煤炭运输保障加强，有助于稳定煤炭供应，支撑煤炭价格，数周内对电厂日耗库存和进口煤价差产生影响"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭供应稳定推高煤电燃料成本，广东等现货电价可能跟涨，数周内影响",
+          "detail": "煤炭供应稳定推高煤电燃料成本，广东等现货电价可能跟涨，数周内影响"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "商务部：上周全国煤炭价格略有回落",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-361-258192-1.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "煤炭价格回落对原油价格影响有限，无直接联动",
+          "detail": "煤炭价格回落对原油价格影响有限，无直接联动"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "煤炭价格回落对天然气价格影响有限，无直接联动",
+          "detail": "煤炭价格回落对天然气价格影响有限，无直接联动"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭价格回落直接降低煤炭价格，数日内对电厂日耗库存和进口煤价差产生影响",
+          "detail": "煤炭价格回落直接降低煤炭价格，数日内对电厂日耗库存和进口煤价差产生影响"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭价格回落降低煤电燃料成本，广东等现货电价可能跟跌，数日内影响",
+          "detail": "煤炭价格回落降低煤电燃料成本，广东等现货电价可能跟跌，数日内影响"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "全国首单迎峰度夏气电日交易试点上线",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20260730/9574.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "气电交易试点对原油价格影响有限，无直接联动",
+          "detail": "气电交易试点对原油价格影响有限，无直接联动"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "气电交易试点可能增加天然气需求，支撑天然气价格，数周内对LNG到岸成本和调峰需求",
+          "detail": "气电交易试点可能增加天然气需求，支撑天然气价格，数周内对LNG到岸成本和调峰需求产生影响"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "气电交易试点对煤炭价格影响有限，无直接联动",
+          "detail": "气电交易试点对煤炭价格影响有限，无直接联动"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "天然气需求增加推高气电燃料成本，广东等现货电价可能跟涨，数周内影响",
+          "detail": "天然气需求增加推高气电燃料成本，广东等现货电价可能跟涨，数周内影响"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "美国否认伊朗关于USS Abraham Lincoln打击和霍尔木兹海峡损失的指控",
+      "time": "Sat, 28 Nov 2026 14:06:43 GMT",
+      "source": "CNBC 能源",
+      "url": [
+        "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹海峡事件引发地缘政治紧张，油价即时上涨；进口到岸平价上升，数日内传导至国",
+          "detail": "霍尔木兹海峡事件引发地缘政治紧张，油价即时上涨；进口到岸平价上升，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，广东现货电价上涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影",
+          "detail": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影响广东等现货电价"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现",
+          "detail": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现货电价上涨"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨",
+          "detail": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "伊朗使用埃隆·马斯克的星链攻击美军，华盛顿邮报报道",
+      "time": "Sat, 28 Nov 2026 23:25:57 GMT",
+      "source": "CNBC 能源",
+      "url": [
+        "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "伊朗攻击美军事件加剧地缘政治紧张，油价即时上涨；进口到岸平价上升，数日内传导至国",
+          "detail": "伊朗攻击美军事件加剧地缘政治紧张，油价即时上涨；进口到岸平价上升，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，广东现货电价上涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影",
+          "detail": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影响广东等现货电价"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现",
+          "detail": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现货电价上涨"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨",
+          "detail": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "泽连斯基敦促美国向普京施压，质疑特朗普将俄罗斯总统称为‘朋友’",
+      "time": "Sat, 28 Nov 2026 22:40:57 GMT",
+      "source": "CNBC 能源",
+      "url": [
+        "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "乌克兰局势紧张加剧地缘政治风险，油价即时上涨；进口到岸平价上升，数日内传导至国内",
+          "detail": "乌克兰局势紧张加剧地缘政治风险，油价即时上涨；进口到岸平价上升，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，广东现货电价上涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影",
+          "detail": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影响广东等现货电价"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现",
+          "detail": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现货电价上涨"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨",
+          "detail": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "伊朗曾使用“星链”为打击美军提供支持",
+      "time": "2026-11-29 10:02",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3207387"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "伊朗使用星链事件加剧地缘政治紧张，油价即时上涨；进口到岸平价上升，数日内传导至国",
+          "detail": "伊朗使用星链事件加剧地缘政治紧张，油价即时上涨；进口到岸平价上升，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，广东现货电价上涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影",
+          "detail": "地缘政治紧张导致LNG进口成本上升，即时传导至国内天然气；替代发电趋紧，数日内影响广东等现货电价"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现",
+          "detail": "地缘政治紧张预期增加进口煤价差，数日内影响秦皇岛动力煤价格；电厂日耗上升，广东现货电价上涨"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨",
+          "detail": "油气价格上涨导致煤电燃料成本上升，广东等现货电价上涨；替代发电趋紧，电价上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "LNG船货“跨境通”首轮交易在沪完成 贸易及人民币结算模式进一步丰富",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20260629/9423.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG跨境交易模式丰富，对国内原油价格影响有限",
+          "detail": "LNG跨境交易模式丰富，对国内原油价格影响有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "LNG跨境交易模式丰富，降低LNG进口成本，数周内传导至国内天然气；替代发电成本",
+          "detail": "LNG跨境交易模式丰富，降低LNG进口成本，数周内传导至国内天然气；替代发电成本下降，广东现货电价可能下降"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG跨境交易模式丰富，对秦皇岛动力煤价格影响有限",
+          "detail": "LNG跨境交易模式丰富，对秦皇岛动力煤价格影响有限"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG跨境交易模式丰富，对广东等现货电价影响有限",
+          "detail": "LNG跨境交易模式丰富，对广东等现货电价影响有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
     }
   ],
   "brief": {
@@ -1673,216 +2198,6 @@
   },
   "pending": [
     {
-      "key": "pressreleaseupdatesstorageandlngmaps",
-      "item": {
-        "id": "EU05",
-        "time": "—",
-        "source": "GIE",
-        "title": "Pressrelease: updates Storage and LNG Maps",
-        "summary": "",
-        "url": "https://www.gie.eu/pressrelease-updates-storage-and-lng-maps/",
-        "category": "欧洲气与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "产地煤价先稳住了支撑来自哪里",
-      "item": {
-        "id": "CNC01",
-        "time": "—",
-        "source": "CCTD",
-        "title": "产地煤价先稳住了，支撑来自哪里？",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-42-258182-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "供应扰动托底煤价反弹持续性有待需求验证",
-      "item": {
-        "id": "CNC02",
-        "time": "—",
-        "source": "CCTD",
-        "title": "[供应扰动托底煤价，反弹持续性有待需求验证]",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-42-258161-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "换不起停不得煤炭运销老系统有第三条路",
-      "item": {
-        "id": "CNC05",
-        "time": "—",
-        "source": "CCTD",
-        "title": "换不起、停不得：煤炭运销老系统有第三条路！",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-176-257984-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于召开2027年度全国煤炭交易会的通知",
-      "item": {
-        "id": "CNC06",
-        "time": "—",
-        "source": "CCTD",
-        "title": "关于召开2027年度全国煤炭交易会的通知",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-69-257850-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "2026年夏季全国煤炭交易会",
-      "item": {
-        "id": "CNC07",
-        "time": "—",
-        "source": "CCTD",
-        "title": "2026年夏季全国煤炭交易会",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=837",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "110月全国煤炭开采和洗选业营业收入增长134%",
-      "item": {
-        "id": "CNC08",
-        "time": "—",
-        "source": "CCTD",
-        "title": "1-10月全国煤炭开采和洗选业营业收入增长13.4%",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-361-258201-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "新疆铁路做好煤炭运输保障群众温暖过冬",
-      "item": {
-        "id": "CNC09",
-        "time": "—",
-        "source": "CCTD",
-        "title": "新疆铁路做好煤炭运输保障群众温暖过冬",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-39-258195-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "商务部上周全国煤炭价格略有回落",
-      "item": {
-        "id": "CNC10",
-        "time": "—",
-        "source": "CCTD",
-        "title": "商务部：上周全国煤炭价格略有回落",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-361-258192-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "全国首单迎峰度夏气电日交易试点上线",
-      "item": {
-        "id": "CNC13",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "全国首单迎峰度夏气电日交易试点上线",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/gsxw/20260730/9574.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "usdeniesiranclaimsoverussabrahamlincolnstrikeandhormuztolls",
-      "item": {
-        "id": "INTL13",
-        "time": "Sat, 28 Nov 2026 14:06:43 GMT",
-        "source": "CNBC 能源",
-        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-        "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-        "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "iranusedelonmusksstarlinkinattacksonusforceswashingtonpostreports",
-      "item": {
-        "id": "INTL12",
-        "time": "Sat, 28 Nov 2026 23:25:57 GMT",
-        "source": "CNBC 能源",
-        "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-        "summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.",
-        "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "zelenskyyurgesustopressureputinquestionstrumpcallingrussianthepresidentafriend",
-      "item": {
-        "id": "INTL14",
-        "time": "Sat, 28 Nov 2026 22:40:57 GMT",
-        "source": "CNBC 能源",
-        "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-        "summary": "\"He can't be a friend,\" Zelenskyy told the British broadcaster in Kyiv, likening Trump's statement to someone calling Adolf Hitler a friend during World War II.",
-        "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "伊朗曾使用星链为打击美军提供支持",
-      "item": {
-        "id": "INTL32",
-        "time": "2026-11-29 10:02",
-        "source": "华尔街见闻",
-        "title": "伊朗曾使用“星链”为打击美军提供支持",
-        "summary": "美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘星链’，为其针对美军的军事行动提供支持”。报道还说，今年3月1日伊朗无人机打击位于科威特的美军基地。根据航空从业人员提供的信息，打击行动后数小时内，太空探索技术公司就对时速超过100英里的飞行器发出身份验证要求",
-        "url": "https://wallstreetcn.com/livenews/3207387",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "lng船货跨境通首轮交易在沪完成贸易及人民币结算模式进一步丰富",
-      "item": {
-        "id": "CNC14",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "LNG船货“跨境通”首轮交易在沪完成 贸易及人民币结算模式进一步丰富",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/gsxw/20260629/9423.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
       "key": "美国华盛顿邮报28日援引多名美国太空探索技术公司内部人士的话报道称伊朗曾于3月初使用星链卫星通信系统辅助其对美军的军事打击报道称太空探索技术公司首",
       "item": {
         "id": "FL08",
@@ -1975,6 +2290,188 @@
         "title": "“华尔街狼王”正遭遇职业生涯最严峻的一段时期。 彭博亿万富翁指数最新显示，卡尔・伊坎（Carl Icahn）个人净资产于上周五跌至12亿美元，为彭博2012年开",
         "summary": "【“华尔街狼王”个人财富5年缩水1400亿】“华尔街狼王”正遭遇职业生涯最严峻的一段时期。 彭博亿万富翁指数最新显示，卡尔・伊坎（Carl Icahn）个人净资产于上周五跌至12亿美元，为彭博2012年开始追踪其财富以来的最低点，过去五年累计缩水约210亿美元（约合人民币1401.477亿元）。 伊坎企业（Icahn Enterprises，IEP）今年已下跌超50%。IEP部分2029年到期债券收益率突破30%，公司整体债务规模约44亿美元。与此同时，IEP旗下核心资产CV",
         "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0005334.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
+      "item": {
+        "id": "INTL36",
+        "time": "2026-11-29 18:23",
+        "source": "华尔街见闻",
+        "title": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
+        "summary": "当地时间29日，伊朗伊斯兰革命卫队海军表示，当天清晨，两艘油轮在霍尔木兹海峡南部海域触雷爆炸并燃起大火。这两艘油轮当时违反了伊朗的相关警告，正行驶在未经授权且非法的航线上。其中一艘为载有超过200万桶原油的超级油轮，在海塞卜港以北海域触雷爆炸。另一艘油轮则在位于该水道东段区域驶离霍尔木兹海峡时触雷，随后起火。（央视新闻）",
+        "url": "https://wallstreetcn.com/livenews/3207426",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "胡塞武装称沙特联军袭击也门荷台达省港口",
+      "item": {
+        "id": "INTL37",
+        "time": "2026-11-29 18:04",
+        "source": "华尔街见闻",
+        "title": "胡塞武装称沙特联军袭击也门荷台达省港口",
+        "summary": "据也门胡塞武装控制的媒体29日消息，沙特阿拉伯主导的多国联军当天对也门荷台达省伊萨角港发动袭击。（央视新闻）",
+        "url": "https://wallstreetcn.com/livenews/3207425",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "opec+settokeepoiloutputunchangedasiranwarcapacityriftspersist",
+      "item": {
+        "id": "INTL13",
+        "time": "Sun, 29 Nov 2026 12:06:03 GMT",
+        "source": "CNBC 能源",
+        "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+        "summary": "The Iran war and disagreements over production capacity threaten another difficult year for OPEC+, as the rival U.S. continues to gain market share.",
+        "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗海军霍尔木兹海峡将继续保持关闭状态",
+      "item": {
+        "id": "INTL33",
+        "time": "2026-11-29 19:45",
+        "source": "华尔街见闻",
+        "title": "伊朗海军：霍尔木兹海峡将继续保持关闭状态",
+        "summary": "据伊朗伊斯兰共和国通讯社报道，伊朗海军司令伊拉尼29日表示，霍尔木兹海峡将继续保持关闭状态，直至伊朗的敌人承认伊朗国家地位并尊重伊朗人民。伊拉尼当天在一场活动上表示，针对伊朗的海上封锁“已被打破”，“‘封锁’一词必须永远从伊朗敌人的词汇中删除”。伊拉尼还表示，伊朗海军已做好与敌人对抗的准备。他同时指责外部势力破坏地区安全，并呼吁地区国家不要支持危害地区安全的行为。（新华社）",
+        "url": "https://wallstreetcn.com/livenews/3207434",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据伊朗伊斯兰共和国通讯社报道伊朗海军司令伊拉尼29日表示霍尔木兹海峡将继续保持关闭状态直至伊朗的敌人承认伊朗国家地位并尊重伊朗人民伊拉尼当天在一场活动上",
+      "item": {
+        "id": "FL07",
+        "time": "2026-11-29 19:42:51",
+        "source": "新浪7×24",
+        "title": "据伊朗伊斯兰共和国通讯社报道，伊朗海军司令伊拉尼29日表示，霍尔木兹海峡将继续保持关闭状态，直至伊朗的敌人承认伊朗国家地位并尊重伊朗人民。伊拉尼当天在一场活动上",
+        "summary": "【伊朗海军：霍尔木兹海峡将继续保持关闭状态】据伊朗伊斯兰共和国通讯社报道，伊朗海军司令伊拉尼29日表示，霍尔木兹海峡将继续保持关闭状态，直至伊朗的敌人承认伊朗国家地位并尊重伊朗人民。伊拉尼当天在一场活动上表示，针对伊朗的海上封锁“已被打破”，“‘封锁’一词必须永远从伊朗敌人的词汇中删除”。伊拉尼还表示，伊朗海军已做好与敌人对抗的准备。他同时指责外部势力破坏地区安全，并呼吁地区国家不要支持危害地区安全的行为。（新华社）",
+        "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesa8492098.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据乌克兰报道乌克兰国防部情报总局部队袭击了俄罗斯萨马拉州陶里亚蒂的库比雪夫氮肥厂",
+      "item": {
+        "id": "FL11",
+        "time": "2026-11-29 19:27:30",
+        "source": "新浪7×24",
+        "title": "据乌克兰报道：乌克兰国防部情报总局部队袭击了俄罗斯萨马拉州陶里亚蒂的库比雪夫氮肥厂。",
+        "summary": "据乌克兰报道：乌克兰国防部情报总局部队袭击了俄罗斯萨马拉州陶里亚蒂的库比雪夫氮肥厂。",
+        "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0448441.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗原子能组织主管eslami国际原子能机构iaea若不谴责美以发动的袭击就不可以检查我方核设施伊朗国家媒体irib",
+      "item": {
+        "id": "INTL32",
+        "time": "2026-11-29 20:26",
+        "source": "华尔街见闻",
+        "title": "伊朗原子能组织主管Eslami：国际原子能机构（IAEA）若不谴责（美以发动的）袭击，就不可以检查我方核设施。（伊朗国家媒体IRIB）",
+        "summary": "伊朗原子能组织主管Eslami：国际原子能机构（IAEA）若不谴责（美以发动的）袭击，就不可以检查我方核设施。（伊朗国家媒体IRIB）",
+        "url": "https://wallstreetcn.com/livenews/3207438",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "泽连斯基乌克兰愿沿当前战线停火并启动谈判",
+      "item": {
+        "id": "INTL40",
+        "time": "2026-11-29 16:30",
+        "source": "华尔街见闻",
+        "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
+        "summary": "乌克兰总统泽连斯基当地时间29日表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。（央视新闻）",
+        "url": "https://wallstreetcn.com/livenews/3207419",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗美元汇率首次突破300万里亚尔",
+      "item": {
+        "id": "INTL34",
+        "time": "2026-11-29 19:44",
+        "source": "华尔街见闻",
+        "title": "伊朗美元汇率首次突破300万里亚尔",
+        "summary": "据追踪伊朗市场报价的网站数据显示，周日，美元在伊朗公开外汇市场的汇率首次达到300万里亚尔，并在交易期间创下3,047,000里亚尔的历史新高。随后里亚尔略有回升，美元交易价格回落至2,989,808里亚尔。TGJU指出，目前的官方汇率约为1美元兑196万里亚尔。",
+        "url": "https://wallstreetcn.com/livenews/3207433",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据追踪伊朗市场报价的网站数据显示周日美元在伊朗公开外汇市场的汇率首次达到300万里亚尔并在交易期间创下3047000里亚尔的历史新高随后里亚尔略有回",
+      "item": {
+        "id": "FL09",
+        "time": "2026-11-29 19:37:33",
+        "source": "新浪7×24",
+        "title": "据追踪伊朗市场报价的网站数据显示，周日，美元在伊朗公开外汇市场的汇率首次达到300万里亚尔，并在交易期间创下3,047,000里亚尔的历史新高。随后里亚尔略有回",
+        "summary": "【伊朗美元汇率首次突破300万里亚尔】据追踪伊朗市场报价的网站数据显示，周日，美元在伊朗公开外汇市场的汇率首次达到300万里亚尔，并在交易期间创下3,047,000里亚尔的历史新高。随后里亚尔略有回升，美元交易价格回落至2,989,808里亚尔。TGJU指出，目前的官方汇率约为1美元兑196万里亚尔。",
+        "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesa4040879.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据知情人士透露以色列反对派领导人eisenkot与看守总理内塔尼亚胡之间的磋商因重大意见分歧而中断eisenkot明确告诉内塔尼亚胡其对反对派选区有承",
+      "item": {
+        "id": "INTL30",
+        "time": "2026-11-29 20:56",
+        "source": "华尔街见闻",
+        "title": "据知情人士透露，以色列反对派领导人Eisenkot与看守总理内塔尼亚胡之间的磋商因重大意见分歧而中断。\n\nEisenkot明确告诉内塔尼亚胡，其对反对派选区有承",
+        "summary": "据知情人士透露，以色列反对派领导人Eisenkot与看守总理内塔尼亚胡之间的磋商因重大意见分歧而中断。\n\nEisenkot明确告诉内塔尼亚胡，其对反对派选区有承诺，一旦组阁成功、将欢迎内塔尼亚胡加盟。（彭博）",
+        "url": "https://wallstreetcn.com/livenews/3207442",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "以色列反对派领导人艾森科特与内塔尼亚胡因重大分歧中止会谈",
+      "item": {
+        "id": "FL03",
+        "time": "2026-11-29 20:47:30",
+        "source": "新浪7×24",
+        "title": "以色列反对派领导人艾森科特与内塔尼亚胡因重大分歧中止会谈。",
+        "summary": "以色列反对派领导人艾森科特与内塔尼亚胡因重大分歧中止会谈。",
+        "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0488378.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊拉克最高司法委员会29日发表声明说伊拉克卡尔赫刑事法院以加入极端组织伊斯兰国的罪名判处该组织7名法国籍成员终身监禁另外两名法国籍成员被判处15年监禁",
+      "item": {
+        "id": "FL04",
+        "time": "2026-11-29 20:22:26",
+        "source": "新浪7×24",
+        "title": "伊拉克最高司法委员会29日发表声明说，伊拉克卡尔赫刑事法院以加入极端组织“伊斯兰国”的罪名，判处该组织7名法国籍成员终身监禁，另外两名法国籍成员被判处15年监禁",
+        "summary": "【伊拉克判处7名法国籍“伊斯兰国”成员终身监禁】伊拉克最高司法委员会29日发表声明说，伊拉克卡尔赫刑事法院以加入极端组织“伊斯兰国”的罪名，判处该组织7名法国籍成员终身监禁，另外两名法国籍成员被判处15年监禁。声明说，此次宣判后，已有35名法国籍人员获刑，他们均为此前被从叙利亚转移至伊拉克的“伊斯兰国”成员。（新华社）",
+        "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3696899.d.html",
         "category": "国内快讯/地缘宏观",
         "raw_price": null
       },
