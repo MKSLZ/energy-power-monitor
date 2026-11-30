@@ -1,21 +1,36 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 06:41",
+  "updated_at": "2026-11-30 17:50",
   "seen_raw_keys": [
+    "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
+    "israelsaysitwillallowaninitialpilotofinternationalstabilizationforceintogaza",
+    "musksspacexdeniespostreportiranusedstarlinkagainstusforcesdemandsretraction",
     "opec+facesgrowingpressureasiraqpushesforhigherquota",
     "opec+failstomakeprogressonkey2027decisionsasriftsemerge",
     "opec+七个成员国在声明中未提及任何石油产量配额变动",
+    "pressreleaseupdatesstorageandlngmaps",
+    "qatarslngrecoveryfallsshortaswintergasdemandrises",
     "spacex否认伊朗使用星链对美军发动袭击",
     "一名代表称opec+一个工作组将结束关于产量的会议彭博",
     "中国石油天然气股份有限公司天津销售分公司2026年12月成品油常态化竞价交易公告",
     "也门胡塞武装最高政治委员会主席迈赫迪马沙特29日通过该组织控制的马西拉电视台发表声明说胡塞武装已对一份由阿曼斡旋的与沙特阿拉伯的和平倡议作出积极回应",
     "也门胡塞武装称对停火倡议作出积极回应",
     "也门胡塞武装称打击沙特多个目标",
+    "产地煤价先稳住了支撑来自哪里",
     "以色列安全内阁允许国际稳定部队首批试点人员进入加沙",
     "伊朗外长要求伊拉克阻止第三方势力袭击伊朗",
     "伊朗称又有一艘油轮在霍尔木兹海峡触雷起火",
+    "俄罗斯受气旋影响楚科奇地区进出航班已暂停",
+    "全面履约监管升级重时间任务2027年电煤",
     "全面履约监管升级重时间任务2027年电煤保供中长期合",
+    "关于开展2026年12月安平管道天然气竞价采购交易的公告",
+    "关于开展中国石化天然气分公司2026年11月预提无忧交易的通知",
+    "关于开展安平管道天然气竞价采购交易的公告",
+    "关于开展揭阳城销及揭阳能源2026年12月2027年1月lng运力竞价交易公告",
+    "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
+    "当地时间29日以色列外交部在社交媒体发表声明称以安全内阁当晚决定允许国际稳定部队首批试点人员进入加沙地带其唯一明确任务是解除巴勒斯坦伊斯兰抵抗运动哈马",
     "熊维中东冲突冲击全球天然气供需格局高气价与区域溢价或将持续",
+    "生物天然气迈入产业化快车道统一价格指数破解行业痛点",
     "美国总统特朗普乌克兰总统泽连斯基已准备好沿当前接触线接受停火"
   ],
   "events": [
@@ -630,6 +645,312 @@
       "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
       "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
       "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "以色列允许国际稳定部队进入加沙地带",
+      "time": "2026-11-30 06:10:24",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3287947.d.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张，推高国际原油价格，进口到岸平价上升；数日内，国内原油价格跟涨，受长",
+          "detail": "地缘政治紧张，推高国际原油价格，进口到岸平价上升；数日内，国内原油价格跟涨，受长协保供影响有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张，国际天然气价格上升，进口成本增加；数日内，国内天然气价格跟涨，受长",
+          "detail": "地缘政治紧张，国际天然气价格上升，进口成本增加；数日内，国内天然气价格跟涨，受长协保供影响有限"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "国际原油和天然气价格上涨，替代效应预期增强，进口煤价差扩大；数日内，国内动力煤价",
+          "detail": "国际原油和天然气价格上涨，替代效应预期增强，进口煤价差扩大；数日内，国内动力煤价格跟涨，受长协保供影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "国际能源价格上涨，煤电和气电燃料成本上升，广东等现货电价跟涨；数日内，受长协电价",
+          "detail": "国际能源价格上涨，煤电和气电燃料成本上升，广东等现货电价跟涨；数日内，受长协电价和容量电价支撑，电价波动有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "2027年电煤全面履约、监管升级、重时间任务",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-42-258031-1.html"
+      ],
+      "nature": "突发",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "电煤履约政策对原油价格无直接影响",
+          "detail": "电煤履约政策对原油价格无直接影响"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "电煤履约政策对天然气价格无直接影响",
+          "detail": "电煤履约政策对天然气价格无直接影响"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "电煤履约政策加强，煤炭需求稳定，秦皇岛动力煤价格稳定；数周内，受长协保供影响，价",
+          "detail": "电煤履约政策加强，煤炭需求稳定，秦皇岛动力煤价格稳定；数周内，受长协保供影响，价格波动有限"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "电煤履约政策对电价无直接影响",
+          "detail": "电煤履约政策对电价无直接影响"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "生物天然气迈入产业化快车道 统一价格指数破解行业痛点",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20260623/9378.html"
+      ],
+      "nature": "数据公布",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "生物天然气产业化对原油价格无直接影响",
+          "detail": "生物天然气产业化对原油价格无直接影响"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "生物天然气产业化推动国内天然气市场发展，SHPGX LNG价格稳定；数周内，受长",
+          "detail": "生物天然气产业化推动国内天然气市场发展，SHPGX LNG价格稳定；数周内，受长协保供影响，价格波动有限"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "生物天然气产业化对煤炭价格无直接影响",
+          "detail": "生物天然气产业化对煤炭价格无直接影响"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "生物天然气产业化对电价无直接影响",
+          "detail": "生物天然气产业化对电价无直接影响"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "卡塔尔LNG产量因冬季天然气需求上升而下降",
+      "time": "Sun, 29 Nov 2026 16:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG产量下降，对国内原油价格影响有限",
+          "detail": "LNG产量下降，对国内原油价格影响有限"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "LNG产量下降，进口成本上升，国内天然气价格短期可能下降",
+          "detail": "LNG产量下降，进口成本上升，国内天然气价格短期可能下降"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG产量下降，对国内煤炭价格影响有限",
+          "detail": "LNG产量下降，对国内煤炭价格影响有限"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG产量下降，对国内电力价格影响有限",
+          "detail": "LNG产量下降，对国内电力价格影响有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "以色列表示将允许国际稳定部队进入加沙地带",
+      "time": "Sun, 29 Nov 2026 20:51:15 GMT",
+      "source": "CNBC 能源",
+      "url": [
+        "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张局势加剧，可能导致中东地区原油供应中断风险上升，进而影响国内原油价格",
+          "detail": "地缘政治紧张局势加剧，可能导致中东地区原油供应中断风险上升，进而影响国内原油价格"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张局势加剧，可能导致中东地区天然气供应中断风险上升，进而影响国内天然气",
+          "detail": "地缘政治紧张局势加剧，可能导致中东地区天然气供应中断风险上升，进而影响国内天然气价格"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张局势可能导致能源替代需求增加，间接推高国内煤炭价格",
+          "detail": "地缘政治紧张局势可能导致能源替代需求增加，间接推高国内煤炭价格"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "能源替代需求增加可能导致煤电燃料成本上升，进而影响国内电力价格",
+          "detail": "能源替代需求增加可能导致煤电燃料成本上升，进而影响国内电力价格"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "产地煤价先稳住了，支撑来自哪里？",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-42-258182-1.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件关注产地煤价稳定，但未涉及原油供应或地缘政治，故对国内原油价格影响有限",
+          "detail": "事件关注产地煤价稳定，但未涉及原油供应或地缘政治，故对国内原油价格影响有限"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件关注产地煤价稳定，但未涉及天然气供应或地缘政治，故对国内天然气价格影响有限",
+          "detail": "事件关注产地煤价稳定，但未涉及天然气供应或地缘政治，故对国内天然气价格影响有限"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "产地煤价稳定可能反映国内煤炭供应充足，进而对国内煤炭价格产生下行压力",
+          "detail": "产地煤价稳定可能反映国内煤炭供应充足，进而对国内煤炭价格产生下行压力"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭价格稳定可能降低煤电燃料成本，进而对国内电力价格产生下行压力",
+          "detail": "煤炭价格稳定可能降低煤电燃料成本，进而对国内电力价格产生下行压力"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
     }
   ],
   "brief": {
@@ -1045,216 +1366,6 @@
   },
   "pending": [
     {
-      "key": "当地时间29日以色列外交部在社交媒体发表声明称以安全内阁当晚决定允许国际稳定部队首批试点人员进入加沙地带其唯一明确任务是解除巴勒斯坦伊斯兰抵抗运动哈马",
-      "item": {
-        "id": "FL06",
-        "time": "2026-11-30 06:10:24",
-        "source": "新浪7×24",
-        "title": "当地时间29日，以色列外交部在社交媒体发表声明称，以安全内阁当晚决定，允许国际稳定部队首批试点人员进入加沙地带，其唯一明确任务是解除巴勒斯坦伊斯兰抵抗运动（哈马",
-        "summary": "【以色列安全内阁允许国际稳定部队首批试点人员进入加沙】当地时间29日，以色列外交部在社交媒体发表声明称，以安全内阁当晚决定，允许国际稳定部队首批试点人员进入加沙地带，其唯一明确任务是解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装。（央视新闻）",
-        "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3287947.d.html",
-        "category": "国内快讯/地缘宏观",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "全面履约监管升级重时间任务2027年电煤",
-      "item": {
-        "id": "CNC03",
-        "time": "—",
-        "source": "CCTD",
-        "title": "[全面履约、监管升级、重时间任务——2027年电煤]",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-42-258031-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "生物天然气迈入产业化快车道统一价格指数破解行业痛点",
-      "item": {
-        "id": "CNC15",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "生物天然气迈入产业化快车道 统一价格指数破解行业痛点",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/gsxw/20260623/9378.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展中国石化天然气分公司2026年11月预提无忧交易的通知",
-      "item": {
-        "id": "CNC18",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展中国石化天然气分公司2026年11月“预提无忧”交易的通知",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261125/10384.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展2026年12月安平管道天然气竞价采购交易的公告",
-      "item": {
-        "id": "CNC19",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2026年12月安平管道天然气竞价采购交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261125/10383.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
-      "item": {
-        "id": "CNC20",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261124/10379.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展揭阳城销及揭阳能源2026年12月2027年1月lng运力竞价交易公告",
-      "item": {
-        "id": "CNC21",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展揭阳城销及揭阳能源2026年12月-2027年1月LNG运力竞价交易公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261124/10378.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展安平管道天然气竞价采购交易的公告",
-      "item": {
-        "id": "CNC22",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展安平管道天然气竞价采购交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261124/10373.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "俄罗斯受气旋影响楚科奇地区进出航班已暂停",
-      "item": {
-        "id": "FL09",
-        "time": "2026-11-30 05:49:34",
-        "source": "新浪7×24",
-        "title": "俄罗斯：受气旋影响，楚科奇地区进出航班已暂停。",
-        "summary": "俄罗斯：受气旋影响，楚科奇地区进出航班已暂停。",
-        "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvx0187279.d.html",
-        "category": "国内快讯/地缘宏观",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "qatarslngrecoveryfallsshortaswintergasdemandrises",
-      "item": {
-        "id": "INTL01",
-        "time": "Sun, 29 Nov 2026 16:00:00 -0600",
-        "source": "OilPrice",
-        "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-        "summary": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction ",
-        "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "musksspacexdeniespostreportiranusedstarlinkagainstusforcesdemandsretraction",
-      "item": {
-        "id": "INTL11",
-        "time": "Sun, 29 Nov 2026 20:10:34 GMT",
-        "source": "CNBC 能源",
-        "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-        "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-        "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "israelsaysitwillallowaninitialpilotofinternationalstabilizationforceintogaza",
-      "item": {
-        "id": "INTL13",
-        "time": "Sun, 29 Nov 2026 20:51:15 GMT",
-        "source": "CNBC 能源",
-        "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
-        "summary": "The Israeli cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas.",
-        "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
-      "item": {
-        "id": "EU04",
-        "time": "—",
-        "source": "GIE",
-        "title": "GIE launches ELSA, bringing European gas storage and LNG data to your phone",
-        "summary": "",
-        "url": "https://www.gie.eu/gie-launches-elsa-bringing-european-gas-storage-and-lng-data-to-your-phone/",
-        "category": "欧洲气与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "pressreleaseupdatesstorageandlngmaps",
-      "item": {
-        "id": "EU05",
-        "time": "—",
-        "source": "GIE",
-        "title": "Pressrelease: updates Storage and LNG Maps",
-        "summary": "",
-        "url": "https://www.gie.eu/pressrelease-updates-storage-and-lng-maps/",
-        "category": "欧洲气与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "产地煤价先稳住了支撑来自哪里",
-      "item": {
-        "id": "CNC01",
-        "time": "—",
-        "source": "CCTD",
-        "title": "产地煤价先稳住了，支撑来自哪里？",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-42-258182-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
       "key": "供应扰动托底煤价反弹持续性有待需求验证",
       "item": {
         "id": "CNC02",
@@ -1389,6 +1500,328 @@
         "title": "当地时间11月29日，美国太空探索技术公司（SpaceX）公司否认伊朗军队曾利用其该公司旗下卫星通信系统“星链”对美军基地实施打击。SpaceX发表声明称，《华",
         "summary": "【SpaceX否认伊朗使用“星链”对美军发动袭击】当地时间11月29日，美国太空探索技术公司（SpaceX）公司否认伊朗军队曾利用其该公司旗下卫星通信系统“星链”对美军基地实施打击。SpaceX发表声明称，《华盛顿邮报》的这篇报道“完全失实”，称没有任何证据表明伊朗军队曾使用过“星链 ”，并要求撤回该报道。美国《华盛顿邮报》28日爆料，美国和以色列2月底对伊朗实施军事打击后，伊朗曾利用“星链”对美军基地实施打击。（央视新闻）",
         "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0065072.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊拉克国家石油营销组织somo因超额分配出口量把约3000万桶巴士拉原油的装船计划从11月延后至12月初",
+      "item": {
+        "id": "INTL40",
+        "time": "2026-11-30 16:41",
+        "source": "华尔街见闻",
+        "title": "伊拉克国家石油营销组织SOMO因超额分配出口量，把约3000万桶巴士拉原油的装船计划从11月延后至12月初。",
+        "summary": "伊拉克国家石油营销组织SOMO因超额分配出口量，把约3000万桶巴士拉原油的装船计划从11月延后至12月初。",
+        "url": "https://wallstreetcn.com/livenews/3207771",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据德国方面近日消息德国联邦网络局最新报告显示受寒潮来袭取暖需求增加天然气消耗增大影响德国天然气储气量降至总容量的545%大幅低于常年同期去年同期",
+      "item": {
+        "id": "FL06",
+        "time": "2026-11-30 17:38:16",
+        "source": "新浪7×24",
+        "title": "据德国方面近日消息，德国联邦网络局最新报告显示，受寒潮来袭、取暖需求增加、天然气消耗增大影响，德国天然气储气量降至总容量的54.5%，大幅低于常年同期，去年同期",
+        "summary": "【德国天然气库容率大幅下降】据德国方面近日消息，德国联邦网络局最新报告显示，受寒潮来袭、取暖需求增加、天然气消耗增大影响，德国天然气储气量降至总容量的54.5%，大幅低于常年同期，去年同期约为68%。该机构表示正“非常严肃”地看待当前状况。德国能源储存倡议协会本月早些时候警告，德国进入供暖季时储气水平已处于历史低位，如果遭遇极端寒冬，天然气供应恐无法完全得到保障。面对供暖季储气不足的批评声音，德国政府准备建立国有战略天然气储备以应对能源紧急情况。（央视新闻）",
+        "url": "—",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "opec+deadlockedasiraqdemandshigheroilproductionquota",
+      "item": {
+        "id": "INTL03",
+        "time": "Mon, 30 Nov 2026 00:35:00 -0600",
+        "source": "OilPrice",
+        "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+        "summary": "OPEC+ on Sunday decided to keep its oil production target for the first quarter of next year unchanged but failed to agree on further targets based on the reviewed production capacity of each member. The review, launched earlier this year, ",
+        "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "oilpricessetforfirstmonthlydeclinesincejuneasriftsemergeatopec+meeting",
+      "item": {
+        "id": "INTL13",
+        "time": "Mon, 30 Nov 2026 09:24:57 GMT",
+        "source": "CNBC 能源",
+        "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+        "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+        "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗坚决否认参与袭击科威特军事设施",
+      "item": {
+        "id": "INTL29",
+        "time": "2026-11-30 17:47",
+        "source": "华尔街见闻",
+        "title": "伊朗坚决否认参与袭击科威特军事设施",
+        "summary": "伊朗外交部发言人巴加埃11月30日说，伊朗坚决否认参与对科威特一处军事设施发动无人机袭击的指控，此次袭击事件“疑点重重”。（新华社）",
+        "url": "https://wallstreetcn.com/livenews/3207853",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "焦煤跌不动了供应收缩+冬储托底",
+      "item": {
+        "id": "CNC01",
+        "time": "—",
+        "source": "CCTD",
+        "title": "焦煤“跌不动”了？供应收缩+冬储托底",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-42-258205-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗外交部发言人巴加埃11月30日说伊朗坚决否认参与对科威特一处军事设施发动无人机袭击的指控此次袭击事件疑点重重新华社",
+      "item": {
+        "id": "FL02",
+        "time": "2026-11-30 17:47:36",
+        "source": "新浪7×24",
+        "title": "伊朗外交部发言人巴加埃11月30日说，伊朗坚决否认参与对科威特一处军事设施发动无人机袭击的指控，此次袭击事件“疑点重重”。（新华社）",
+        "summary": "【伊朗坚决否认参与袭击科威特军事设施】伊朗外交部发言人巴加埃11月30日说，伊朗坚决否认参与对科威特一处军事设施发动无人机袭击的指控，此次袭击事件“疑点重重”。（新华社）",
+        "url": "—",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "报告显示我国天然气消费十年成倍增长上海价格加快走向市场",
+      "item": {
+        "id": "CNC13",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "报告显示我国天然气消费十年成倍增长 “上海价格”加快走向市场",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/gsxw/20261130/10401.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "chinacutslngimportsashighglobalgaspricesbite",
+      "item": {
+        "id": "INTL01",
+        "time": "Mon, 30 Nov 2026 03:45:00 -0600",
+        "source": "OilPrice",
+        "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
+        "summary": "China is on track to import lower volumes of liquefied natural gas in November as comfortably high gas inventories and high spot LNG prices have reduced purchases in recent weeks despite the coming winter.  Chinese LNG imports are set to be",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗重申不会向其他国家转移浓缩核材料",
+      "item": {
+        "id": "INTL37",
+        "time": "2026-11-30 16:48",
+        "source": "华尔街见闻",
+        "title": "伊朗重申不会向其他国家转移浓缩核材料",
+        "summary": "当地时间30日，伊朗外交部发言人巴加埃表示，伊朗针对核问题的立场十分明确，目前尚未达到可以就此展开谈判的阶段。伊朗在浓缩核材料问题上的立场已由最高层明确阐明，即这些材料绝不会转移至其他国家。",
+        "url": "https://wallstreetcn.com/livenews/3207776",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗称缴获的星链设备属合法战利品",
+      "item": {
+        "id": "INTL41",
+        "time": "2026-11-30 16:35",
+        "source": "华尔街见闻",
+        "title": "伊朗称缴获的“星链”设备属合法战利品",
+        "summary": "伊朗外交部发言人巴加埃11月30日回应有关伊朗将“星链”设备用于军事用途的报道时表示，伊方缴获的相关设备属于“合法战利品”，缴获方有权决定如何使用这些设备。",
+        "url": "https://wallstreetcn.com/livenews/3207767",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "国内最大容量压缩空气储能电站配网工程建成",
+      "item": {
+        "id": "INTL42",
+        "time": "2026-11-30 16:32",
+        "source": "华尔街见闻",
+        "title": "国内最大容量压缩空气储能电站配网工程建成",
+        "summary": "从国网江苏省电力有限公司获悉，国内最大容量压缩空气储能电站——华能金坛盐穴压缩空气储能发电二期项目配套接网工程在江苏常州正式竣工，对保障地区能源供应、推动低碳转型具有重要意义。",
+        "url": "https://wallstreetcn.com/livenews/3207766",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "cctd国内煤炭一周资讯11月23日11月27日",
+      "item": {
+        "id": "CNC08",
+        "time": "—",
+        "source": "CCTD",
+        "title": "CCTD：国内煤炭一周资讯（11月23日-11月27日）",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=653&id=258216",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "如何让地质保障更好适配煤炭转型发展",
+      "item": {
+        "id": "CNC09",
+        "time": "—",
+        "source": "CCTD",
+        "title": "如何让地质保障更好适配煤炭转型发展？",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258215-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "唐山市煤矿行业双控工作推进会在开滦召开",
+      "item": {
+        "id": "CNC10",
+        "time": "—",
+        "source": "CCTD",
+        "title": "唐山市煤矿行业“双控”工作推进会在开滦召开",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258214-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展中海油能源发展股份有限公司销售服务分公司凝析油竞价交易的公告",
+      "item": {
+        "id": "CNC22",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展中海油能源发展股份有限公司销售服务分公司凝析油竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261123/10371.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "英国央行塞帕银行伊朗国有银行可能面临倒闭",
+      "item": {
+        "id": "FL04",
+        "time": "2026-11-30 17:43:47",
+        "source": "新浪7×24",
+        "title": "英国央行：塞帕银行（伊朗国有银行）可能面临倒闭。",
+        "summary": "英国央行：塞帕银行（伊朗国有银行）可能面临倒闭。",
+        "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirf3202192.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "韩国国会财政委员会批准电动汽车国产税收抵免法案",
+      "item": {
+        "id": "INTL33",
+        "time": "2026-11-30 17:10",
+        "source": "华尔街见闻",
+        "title": "韩国国会财政委员会批准电动汽车国产税收抵免法案",
+        "summary": "据韩国财政部声明，韩国国会财政委员会已批准一项法案，将电动汽车纳入国内生产税收抵免计划。该措施将为国产电动汽车提供税收抵免，但法案仍需获得国会全体会议批准。",
+        "url": "https://wallstreetcn.com/livenews/3207788",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "联发科拟筹集14亿美元贷款",
+      "item": {
+        "id": "INTL34",
+        "time": "2026-11-30 17:05",
+        "source": "华尔街见闻",
+        "title": "联发科拟筹集14亿美元贷款",
+        "summary": "据知情人士透露，联发科正与多家银行洽谈一笔约新台币450亿元的银团贷款，用于一般营运资金。公司正持续强化流动性，以配合多家科技大厂自行开发AI芯片的需求。联发科预计2027年定制AI芯片销售规模可达约160亿美元，并已开始出货首款定制AI芯片，第四季度预计贡献25亿美元营收。联发科过去与英伟达合作密切，并已承诺在未来数据中心客户项目中采用英伟达的NVLink Fusion等技术。（彭博）",
+        "url": "https://wallstreetcn.com/livenews/3207787",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "国家铁路局等部门到2027年储能型锂电池铁路运输通道有效打通动力型锂电池铁路运输规模显著扩大",
+      "item": {
+        "id": "INTL35",
+        "time": "2026-11-30 17:01",
+        "source": "华尔街见闻",
+        "title": "国家铁路局等部门：到2027年储能型锂电池铁路运输通道有效打通，动力型锂电池铁路运输规模显著扩大",
+        "summary": "国家铁路局、工业和信息化部、国家能源局、中国国家铁路集团有限公司发布关于加快提升锂电池铁路运输服务保障能力的意见。其中提到，以强化锂电池源头质量安全管控、扩大动力型锂电池运输规模、打通储能型锂电池运输通道为重点，加快构建安全高效、便捷畅通、绿色低碳的锂电池铁路运输服务体系，力争到2027年，储能型锂电池铁路运输通道有效打通，动力型锂电池铁路运输规模显著扩大，运输规则标准体系基本健全，运输效率和服务质量明显提升，企业综合物流成本进一步降低，更好服务新能源汽车和锂电池产业发展，为",
+        "url": "https://wallstreetcn.com/livenews/3207784",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "国家铁路局等部门加强锂电池企业规范管理推动技术进步和规范发展",
+      "item": {
+        "id": "INTL36",
+        "time": "2026-11-30 17:00",
+        "source": "华尔街见闻",
+        "title": "国家铁路局等部门：加强锂电池企业规范管理，推动技术进步和规范发展",
+        "summary": "国家铁路局、工业和信息化部、国家能源局、中国国家铁路集团有限公司近日联合印发《关于加快提升锂电池铁路运输服务保障能力的意见》。其中提出，加强锂电池企业规范管理。持续实施《锂离子电池行业规范条件》《锂离子电池行业规范公告管理办法》等政策措施，推动锂电池生产企业申请列入锂离子电池行业规范公告名单，严格按照规范条件要求组织生产经营活动，强化锂电池安全和质量管理，推动技术进步和规范发展。",
+        "url": "https://wallstreetcn.com/livenews/3207781",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "在岸人民币兑美元北京时间1630官方收报66527较上一交易日官方收盘价涨17点较上日夜盘收盘涨14点",
+      "item": {
+        "id": "INTL43",
+        "time": "2026-11-30 16:30",
+        "source": "华尔街见闻",
+        "title": "在岸人民币兑美元北京时间16:30官方收报6.6527，较上一交易日官方收盘价涨17点，较上日夜盘收盘涨14点。",
+        "summary": "在岸人民币兑美元北京时间16:30官方收报6.6527，较上一交易日官方收盘价涨17点，较上日夜盘收盘涨14点。",
+        "url": "https://wallstreetcn.com/livenews/3207765",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "自2026年12月5日起含出票日期调整国内航线旅客运输燃油附加费征收标准为800公里含以下航段每位旅客收取人民币80元800公里以上航段每位",
+      "item": {
+        "id": "FL07",
+        "time": "2026-11-30 17:37:26",
+        "source": "新浪7×24",
+        "title": "自2026年12月5日起（含，出票日期），调整国内航线旅客运输燃油附加费征收标准为：800公里（含）以下航段：每位旅客收取人民币80元；800公里以上航段，每位",
+        "summary": "【12月5日起国内航线燃油附加费调整】自2026年12月5日起（含，出票日期），调整国内航线旅客运输燃油附加费征收标准为：800公里（含）以下航段：每位旅客收取人民币80元；800公里以上航段，每位旅客收取人民币150元。800公里以下燃油费没有调整，800公里以上涨10元。",
+        "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirf3196877.d.html",
         "category": "国内快讯/地缘宏观",
         "raw_price": null
       },
