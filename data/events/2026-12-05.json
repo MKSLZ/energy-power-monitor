@@ -1,21 +1,36 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05 03:02",
+  "updated_at": "2026-12-05 09:47",
   "seen_raw_keys": [
+    "europetargetsfuelsupplytorussiainmeetingonshadowfleetdeterrence",
+    "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
     "iranclaimsthreemoretankershitminesinhormuz",
     "natodividedovershootingdownrussianmissilesoverukraine",
+    "oilmarketstornbetweentankerattacksandrecordusproduction",
+    "oilpricestumbleasdemandfearsovershadowhormuzrisks",
     "上期所原油期货2701合约夜盘收跌172%报59560元人民币桶沪金夜盘收涨068%沪银收涨086%",
+    "上期所原油期货夜盘收跌172%报59560元人民币桶沪金夜盘收涨068%沪银收涨086%",
     "中国石油天然气股份有限公司天津销售分公司2026年12月成品油常态化竞价交易公告",
+    "中央气象台中东部将有大范围雨雪天气赣渝",
     "全面履约监管升级重时间任务2027年电煤保供中长期合",
+    "关于开展2026年12月安平管道天然气竞价交易的公告",
+    "关于开展2026年12月安平管道天然气竞价采购交易的公告",
+    "关于开展中国石化天然气分公司2026年11月预提无忧交易的通知",
+    "关于开展安平管道天然气竞价交易的公告",
+    "关于开展张应站管道天然气竞价采购交易的公告",
+    "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
     "基辅市长一架俄罗斯无人机坠落在乌克兰首都基辅市中心的空旷区域造成人员受伤",
     "天然气市场拐点预计在2029年访睿咨得能源中国区总经理朱新磊",
     "市场消息伊朗外长阿拉格齐将于今晚周五前往卡塔尔参加第24届多哈论坛",
     "市场消息美国副总统万斯会见卡塔尔和阿联酋官员协调对伊朗的外交政策",
+    "截至12月1日当周ice布伦特原油投机者净多头头寸增加45351手至175264手",
     "打造5a级天然气产业链访中国海油集团能源经济研究院院长王震",
+    "报告显示我国天然气消费十年成倍增长上海价格加快走向市场",
     "报道万斯会见卡塔尔阿联酋官员协调对伊朗外交沟通",
     "据两名知情美国官员透露美国副总统万斯周四在白宫会见卡塔尔与阿联酋高级官员旨在协调美方同伊朗的沟通渠道消息人士表示美伊当下并未开展实质性谈判白宫希望确保",
     "洲际交易所ice12月1日当周投机者所持ice布伦特原油投机者净多头头寸增加45351手合约至175264手合约所持ice柴油净多头头寸增加",
     "电煤保供速度守护齐鲁民生温度",
+    "美国总统特朗普台积电将在美国投资2650亿美元新浪",
     "美国石油钻井数470前值470"
   ],
   "events": [
@@ -528,6 +543,414 @@
       "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲",
       "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
       "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "我国天然气消费十年成倍增长 “上海价格”加快走向市场",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20261130/10401.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件涉及天然气消费增长，但对原油影响有限，因两者关联性较弱",
+          "detail": "事件涉及天然气消费增长，但对原油影响有限，因两者关联性较弱"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "天然气消费增长，推动国内天然气需求上升，预期带动国内天然气价格上升，影响为即时",
+          "detail": "天然气消费增长，推动国内天然气需求上升，预期带动国内天然气价格上升，影响为即时"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气消费增长对煤炭影响有限，因两者替代性不强",
+          "detail": "天然气消费增长对煤炭影响有限，因两者替代性不强"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "天然气消费增长将提高天然气发电比例，预期带动电力现货价格上升，影响为即时",
+          "detail": "天然气消费增长将提高天然气发电比例，预期带动电力现货价格上升，影响为即时"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "上海石油天然气交易中心开展2026年12月安平管道天然气竞价采购交易",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/jygg/20261125/10383.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "竞价采购交易对原油价格影响有限，未直接影响进口到岸平价及汇率",
+          "detail": "竞价采购交易对原油价格影响有限，未直接影响进口到岸平价及汇率"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "竞价采购交易可能提升天然气需求预期，带动国内天然气价格",
+          "detail": "竞价采购交易可能提升天然气需求预期，带动国内天然气价格"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气竞价采购对煤炭价格影响有限，未直接影响能源替代与冬储预期",
+          "detail": "天然气竞价采购对煤炭价格影响有限，未直接影响能源替代与冬储预期"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气竞价采购对电力价格影响有限，未直接影响煤电度电燃料成本",
+          "detail": "天然气竞价采购对电力价格影响有限，未直接影响煤电度电燃料成本"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "上海石油天然气交易中心开展江门华润燃气有限公司管道天然气竞价采购交易",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/jygg/20261124/10379.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "竞价采购交易对原油价格影响有限，未直接影响进口到岸平价及汇率",
+          "detail": "竞价采购交易对原油价格影响有限，未直接影响进口到岸平价及汇率"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "竞价采购交易可能提升天然气需求预期，带动国内天然气价格",
+          "detail": "竞价采购交易可能提升天然气需求预期，带动国内天然气价格"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气竞价采购对煤炭价格影响有限，未直接影响能源替代与冬储预期",
+          "detail": "天然气竞价采购对煤炭价格影响有限，未直接影响能源替代与冬储预期"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气竞价采购对电力价格影响有限，未直接影响煤电度电燃料成本",
+          "detail": "天然气竞价采购对电力价格影响有限，未直接影响煤电度电燃料成本"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "上期所原油期货夜盘收跌，沪金夜盘收涨，沪银收涨",
+      "time": "2026-12-05 02:30:02",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffp8590356.d.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "原油期货价格下跌，表明市场看跌预期增强，原油价格下降",
+          "detail": "原油期货价格下跌，表明市场看跌预期增强，原油价格下降"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "原油价格下跌，降低天然气价格预期，尤其是进口LNG到岸成本下降",
+          "detail": "原油价格下跌，降低天然气价格预期，尤其是进口LNG到岸成本下降"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "原油价格下跌，降低能源替代预期，带动煤炭需求减少，价格下降",
+          "detail": "原油价格下跌，降低能源替代预期，带动煤炭需求减少，价格下降"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "原油价格下跌，降低煤电度电燃料成本，推动电力现货价格下降",
+          "detail": "原油价格下跌，降低煤电度电燃料成本，推动电力现货价格下降"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "中央气象台：中东部将有大范围雨雪天气",
+      "time": "—",
+      "source": "中国气象局",
+      "url": [
+        "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xzytq/202612/t20261204_8175319.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "雨雪天气对原油价格影响有限，未直接影响进口到岸平价及汇率",
+          "detail": "雨雪天气对原油价格影响有限，未直接影响进口到岸平价及汇率"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "雨雪天气对天然气价格影响有限，未直接影响能源替代与冬储预期",
+          "detail": "雨雪天气对天然气价格影响有限，未直接影响能源替代与冬储预期"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "雨雪天气可能增加煤炭取暖需求，带动煤炭价格上升",
+          "detail": "雨雪天气可能增加煤炭取暖需求，带动煤炭价格上升"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "雨雪天气可能增加电力需求，推动电力现货价格上升",
+          "detail": "雨雪天气可能增加电力需求，推动电力现货价格上升"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "欧佩克+意外减产引发市场担忧，油价暴跌",
+      "time": "Fri, 04 Dec 2026 10:44:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘油价暴跌，进口到岸平价下降，国内原油价格跟随下行；数日内，长协保供缓冲作用强",
+          "detail": "外盘油价暴跌，进口到岸平价下降，国内原油价格跟随下行；数日内，长协保供缓冲作用强，现货价格下行压力较大"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘油气价格下跌，进口成本降低，国内天然气价格跟随下行；数日内，长协保供和门站管",
+          "detail": "外盘油气价格下跌，进口成本降低，国内天然气价格跟随下行；数日内，长协保供和门站管制作用强，现货价格下行压力较大"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格下跌，能源替代需求减少，进口煤价差预期下降，国内煤炭价格跟随下行；数日内",
+          "detail": "油气价格下跌，能源替代需求减少，进口煤价差预期下降，国内煤炭价格跟随下行；数日内，长协保供作用强，现货价格下行压力较大"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气和煤炭价格下跌，煤电和气电度电燃料成本下降，广东等国内现货电价跟随下行；数日",
+          "detail": "油气和煤炭价格下跌，煤电和气电度电燃料成本下降，广东等国内现货电价跟随下行；数日内，长协保供和容量电价作用强，电价下行压力较大"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "欧洲会议讨论对俄燃料供应以遏制影子舰队",
+      "time": "Fri, 04 Dec 2026 08:30:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治风险加剧，外盘油气价格下行；进口到岸平价下降，国内油气价格跟随下行；数日",
+          "detail": "地缘政治风险加剧，外盘油气价格下行；进口到岸平价下降，国内油气价格跟随下行；数日内，长协保供和门站管制作用强，现货价格下行压力较大"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治风险加剧，外盘油气价格下行；进口成本降低，国内天然气价格跟随下行；数日内",
+          "detail": "地缘政治风险加剧，外盘油气价格下行；进口成本降低，国内天然气价格跟随下行；数日内，长协保供和门站管制作用强，现货价格下行压力较大"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "地缘政治事件对国内煤炭市场影响有限，长协限价和保供政策稳定市场",
+          "detail": "地缘政治事件对国内煤炭市场影响有限，长协限价和保供政策稳定市场"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "地缘政治事件对国内电力市场影响有限，长协保供和容量电价政策稳定市场",
+          "detail": "地缘政治事件对国内电力市场影响有限，长协保供和容量电价政策稳定市场"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "油市在油轮袭击和创纪录的美国产量之间摇摆",
+      "time": "Fri, 04 Dec 2026 06:30:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "美国产量增加，外盘油价下行；进口到岸平价下降，国内原油价格跟随下行；数日内，长协",
+          "detail": "美国产量增加，外盘油价下行；进口到岸平价下降，国内原油价格跟随下行；数日内，长协保供缓冲作用强，现货价格下行压力较大"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "美国产量增加，外盘油气价格下行；进口成本降低，国内天然气价格跟随下行；数日内，长",
+          "detail": "美国产量增加，外盘油气价格下行；进口成本降低，国内天然气价格跟随下行；数日内，长协保供和门站管制作用强，现货价格下行压力较大"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "地缘政治事件对国内煤炭市场影响有限，长协限价和保供政策稳定市场",
+          "detail": "地缘政治事件对国内煤炭市场影响有限，长协限价和保供政策稳定市场"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "地缘政治事件对国内电力市场影响有限，长协保供和容量电价政策稳定市场",
+          "detail": "地缘政治事件对国内电力市场影响有限，长协保供和容量电价政策稳定市场"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
     }
   ],
   "brief": {
@@ -892,216 +1315,6 @@
   },
   "pending": [
     {
-      "key": "报告显示我国天然气消费十年成倍增长上海价格加快走向市场",
-      "item": {
-        "id": "CNC15",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "报告显示我国天然气消费十年成倍增长 “上海价格”加快走向市场",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/gsxw/20261130/10401.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展2026年12月安平管道天然气竞价交易的公告",
-      "item": {
-        "id": "CNC16",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2026年12月安平管道天然气竞价交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261202/10410.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展安平管道天然气竞价交易的公告",
-      "item": {
-        "id": "CNC17",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展安平管道天然气竞价交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261201/10408.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展张应站管道天然气竞价采购交易的公告",
-      "item": {
-        "id": "CNC18",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展张应站管道天然气竞价采购交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261201/10407.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展中国石化天然气分公司2026年11月预提无忧交易的通知",
-      "item": {
-        "id": "CNC20",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展中国石化天然气分公司2026年11月“预提无忧”交易的通知",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261125/10384.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展2026年12月安平管道天然气竞价采购交易的公告",
-      "item": {
-        "id": "CNC21",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2026年12月安平管道天然气竞价采购交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261125/10383.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
-      "item": {
-        "id": "CNC22",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展江门华润燃气有限公司管道天然气竞价采购交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261124/10379.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "截至12月1日当周ice布伦特原油投机者净多头头寸增加45351手至175264手",
-      "item": {
-        "id": "FL04",
-        "time": "2026-12-05 02:35:01",
-        "source": "新浪7×24",
-        "title": "截至12月1日当周，ICE布伦特原油投机者净多头头寸增加45,351手，至175,264手。",
-        "summary": "截至12月1日当周，ICE布伦特原油投机者净多头头寸增加45,351手，至175,264手。",
-        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffc4954298.d.html",
-        "category": "国内快讯/地缘宏观",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "上期所原油期货夜盘收跌172%报59560元人民币桶沪金夜盘收涨068%沪银收涨086%",
-      "item": {
-        "id": "FL07",
-        "time": "2026-12-05 02:30:02",
-        "source": "新浪7×24",
-        "title": "上期所原油期货夜盘收跌1.72%，报595.60元人民币/桶。沪金夜盘收涨0.68%，沪银收涨0.86%。",
-        "summary": "上期所原油期货夜盘收跌1.72%，报595.60元人民币/桶。沪金夜盘收涨0.68%，沪银收涨0.86%。",
-        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffp8590356.d.html",
-        "category": "国内快讯/地缘宏观",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "中央气象台中东部将有大范围雨雪天气赣渝",
-      "item": {
-        "id": "WX12",
-        "time": "—",
-        "source": "中国气象局",
-        "title": "中央气象台：中东部将有大范围雨雪天气 赣渝...",
-        "summary": "",
-        "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xzytq/202612/t20261204_8175319.html",
-        "category": "天气季节",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "oilpricestumbleasdemandfearsovershadowhormuzrisks",
-      "item": {
-        "id": "INTL03",
-        "time": "Fri, 04 Dec 2026 10:44:00 -0600",
-        "source": "OilPrice",
-        "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-        "summary": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "europetargetsfuelsupplytorussiainmeetingonshadowfleetdeterrence",
-      "item": {
-        "id": "INTL08",
-        "time": "Fri, 04 Dec 2026 08:30:00 -0600",
-        "source": "OilPrice",
-        "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
-        "summary": "Western countries and allies led by the UK and France are discussing plans for sanctions against tankers supplying fuels to Russia in a summit in Paris on Friday centered on combating the shadow fleet. About 40 countries of the so-called Co",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "oilmarketstornbetweentankerattacksandrecordusproduction",
-      "item": {
-        "id": "INTL10",
-        "time": "Fri, 04 Dec 2026 06:30:00 -0600",
-        "source": "OilPrice",
-        "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
-        "summary": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave s",
-        "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "美国总统特朗普台积电将在美国投资2650亿美元新浪",
-      "item": {
-        "id": "INTL34",
-        "time": "2026-12-05 02:27",
-        "source": "华尔街见闻",
-        "title": "美国总统特朗普：台积电将在美国投资2650亿美元。（新浪）",
-        "summary": "美国总统特朗普：台积电将在美国投资2650亿美元。（新浪）",
-        "url": "https://wallstreetcn.com/livenews/3210841",
-        "category": "宏观金融",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
-      "item": {
-        "id": "EU06",
-        "time": "—",
-        "source": "GIE",
-        "title": "GIE launches ELSA, bringing European gas storage and LNG data to your phone",
-        "summary": "",
-        "url": "https://www.gie.eu/gie-launches-elsa-bringing-european-gas-storage-and-lng-data-to-your-phone/",
-        "category": "欧洲气与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
       "key": "2027年度全国煤炭交易会在山东青岛开幕",
       "item": {
         "id": "CNC01",
@@ -1236,6 +1449,216 @@
         "title": "塔斯社4日援引俄罗斯总统新闻秘书佩斯科夫的话报道说，受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席本月14日至15日在美国迈阿密举行的二十国集团峰会。美国总统",
         "summary": "【俄外长将率代表团出席在美举行的二十国集团峰会】塔斯社4日援引俄罗斯总统新闻秘书佩斯科夫的话报道说，受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席本月14日至15日在美国迈阿密举行的二十国集团峰会。美国总统特朗普2日表示，俄方将派代表出席二十国集团迈阿密峰会，但普京是否出席仍不确定。（新华社）",
         "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffp8587917.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "特朗普我们不需要加拿大的木材石油和汽车",
+      "item": {
+        "id": "INTL38",
+        "time": "2026-12-05 08:57",
+        "source": "华尔街见闻",
+        "title": "特朗普：我们不需要加拿大的木材、石油和汽车。",
+        "summary": "特朗普：我们不需要加拿大的木材、石油和汽车。",
+        "url": "https://wallstreetcn.com/livenews/3210931",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "中央气象台中东部将有大范围雨雪天气安徽江",
+      "item": {
+        "id": "WX12",
+        "time": "—",
+        "source": "中国气象局",
+        "title": "中央气象台：中东部将有大范围雨雪天气 安徽江...",
+        "summary": "",
+        "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xzytq/202612/t20261205_8178324.html",
+        "category": "天气季节",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "中央气象台中东部将有大范围雨雪天气安徽江苏等地将有强对流天气",
+      "item": {
+        "id": "WX13",
+        "time": "—",
+        "source": "中国气象局",
+        "title": "中央气象台：中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+        "summary": "",
+        "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xzytq/202612/t20261205_8178324.html",
+        "category": "天气季节",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "沙特首都利雅得传出爆炸声",
+      "item": {
+        "id": "INTL31",
+        "time": "2026-12-05 09:20",
+        "source": "华尔街见闻",
+        "title": "沙特首都利雅得传出爆炸声",
+        "summary": "当地时间12月5日，沙特首都利雅得传出爆炸声。此前，当地居民收到经由手机程序发布的防空警报。5日凌晨，沙特主导的多国联军发言人在社交媒体上通报称，联军防空部队拦截并摧毁了也门胡塞武装向利雅得地区发射的一枚弹道导弹。（央视新闻）",
+        "url": "https://wallstreetcn.com/livenews/3210946",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "2060年我国终端电气化率将达到62%",
+      "item": {
+        "id": "INTL32",
+        "time": "2026-12-05 09:20",
+        "source": "华尔街见闻",
+        "title": "2060年我国终端电气化率将达到62%",
+        "summary": "我国非化石能源加快增长，正逐步成为能源供应主体。到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局；到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。（央视新闻）",
+        "url": "https://wallstreetcn.com/livenews/3210945",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "特朗普谈伊朗我们在等着他们尽量表现得友善我们可以稍等一等我们随时可以解决掉他们",
+      "item": {
+        "id": "INTL39",
+        "time": "2026-12-05 08:46",
+        "source": "华尔街见闻",
+        "title": "特朗普谈伊朗：我们在等着他们，尽量表现得友善。\n\n我们可以稍等一等，我们随时可以解决掉他们。",
+        "summary": "特朗普谈伊朗：我们在等着他们，尽量表现得友善。\n\n我们可以稍等一等，我们随时可以解决掉他们。",
+        "url": "https://wallstreetcn.com/livenews/3210927",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "特朗普重申美国不得不对伊朗进行一次excursion军事行动突击",
+      "item": {
+        "id": "INTL40",
+        "time": "2026-12-05 08:45",
+        "source": "华尔街见闻",
+        "title": "特朗普重申，美国不得不对伊朗进行一次“excursion”（军事行动/突击）。",
+        "summary": "特朗普重申，美国不得不对伊朗进行一次“excursion”（军事行动/突击）。",
+        "url": "https://wallstreetcn.com/livenews/3210926",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "美国总统特朗普伊朗战争肯定会在我的任期内结束",
+      "item": {
+        "id": "INTL41",
+        "time": "2026-12-05 07:29",
+        "source": "华尔街见闻",
+        "title": "美国总统特朗普：伊朗战争肯定会在我的任期内结束。",
+        "summary": "美国总统特朗普：伊朗战争肯定会在我的任期内结束。",
+        "url": "https://wallstreetcn.com/livenews/3210920",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "报道f16战机在伊朗附近坠毁飞行员被无人艇救起",
+      "item": {
+        "id": "INTL42",
+        "time": "2026-12-05 06:58",
+        "source": "华尔街见闻",
+        "title": "报道：F-16战机在伊朗附近坠毁，飞行员被无人艇救起",
+        "summary": "据知情人士透露，一架F-16战斗机周五在霍尔木兹海峡附近坠毁，飞行员随后被一艘美国无人艇成功救起。飞行员当时正在该水域附近执行任务，飞机随后坠毁。目前，美国方面仍在努力查明飞机坠毁的原因。",
+        "url": "https://wallstreetcn.com/livenews/3210915",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "标普道琼斯指数公司将cheniereenergyinclngroivantsciencesltdroiv纳入标普500指数公司取代mo",
+      "item": {
+        "id": "INTL48",
+        "time": "2026-12-05 06:19",
+        "source": "华尔街见闻",
+        "title": "标普道琼斯指数公司：将Cheniere Energy Inc.（LNG）、Roivant Sciences Ltd.（ROIV）纳入标普500指数公司，取代Mo",
+        "summary": "标普道琼斯指数公司：将Cheniere Energy Inc.（LNG）、Roivant Sciences Ltd.（ROIV）纳入标普500指数公司，取代Mosaic、Alexandria Real Estate。",
+        "url": "https://wallstreetcn.com/livenews/3210905",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "近日浙江省发展改革委省经信厅印发浙江省新能源汽车产业集群发展三年行动计划20262028年行动计划提出协同推进算力适配与数据资源高质量建设",
+      "item": {
+        "id": "FL05",
+        "time": "2026-12-05 09:31:18",
+        "source": "新浪7×24",
+        "title": "近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，协同推进算力适配与数据资源高质量建设",
+        "summary": "【浙江：依托省内算力基础设施优势，搭建智能汽车算力调度与适配平台】近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，协同推进算力适配与数据资源高质量建设。依托省内算力基础设施优势，搭建智能汽车算力调度与适配平台，降低企业算力使用门槛。指导杭州开展试点区域高精度地图数据众源更新及北斗高精度定位接入测试，建设智能驾驶等重点行业高质量数据集。鼓励企业开展自动驾驶数据处理与标注，汇聚整合封闭场地、开放道路测试数",
+        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazway8246205.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "近日浙江省发展改革委省经信厅印发浙江省新能源汽车产业集群发展三年行动计划20262028年行动计划提出推动l3级及以上级别自动驾驶车型产业",
+      "item": {
+        "id": "FL06",
+        "time": "2026-12-05 09:30:11",
+        "source": "新浪7×24",
+        "title": "近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，推动L3级及以上级别自动驾驶车型产业",
+        "summary": "【浙江：积极推动L3级及以上级别自动驾驶车型研发布局与生产制造】近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，推动L3级及以上级别自动驾驶车型产业化进程。积极推动L3级及以上级别自动驾驶车型研发布局与生产制造，前瞻布局Robotaxi（无人驾驶出租车）、智能接驳车等基于自动驾驶技术的新形态整车。鼓励企业面向高速与城市快速路等典型场景，开展L3级车型的工程化开发与测试验证。引导企业提前布局L4、L5级",
+        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwcm1751912.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "近日浙江省发展改革委省经信厅印发浙江省新能源汽车产业集群发展三年行动计划20262028年行动计划提出持续提升整车综合竞争力扶优扶强骨干",
+      "item": {
+        "id": "FL07",
+        "time": "2026-12-05 09:29:35",
+        "source": "新浪7×24",
+        "title": "近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，持续提升整车综合竞争力。扶优扶强骨干",
+        "summary": "【浙江：扶优扶强骨干整车企业，支持吉利、零跑等头部企业巩固技术、品牌和市场优势，打造具有国际竞争力的整车企业】近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，持续提升整车综合竞争力。扶优扶强骨干整车企业，支持吉利、零跑等头部企业巩固技术、品牌和市场优势，打造具有国际竞争力的整车企业。积极落实国家汽车企业集团化试点工作部署，推动省内骨干企业试点方案深化落地，优化产能统筹与要素配置，防止低效重复建设和行业",
+        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwca5022487.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "近日浙江省发展改革委省经信厅印发浙江省新能源汽车产业集群发展三年行动计划20262028年行动计划提出到2028年全省新能源汽车年产量突",
+      "item": {
+        "id": "FL08",
+        "time": "2026-12-05 09:29:30",
+        "source": "新浪7×24",
+        "title": "近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，到2028年，全省新能源汽车年产量突",
+        "summary": "【浙江：到2028年，全省新能源汽车年产量突破200万辆】近日，浙江省发展改革委、省经信厅印发《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》。《行动计划》提出，到2028年，全省新能源汽车年产量突破200万辆，位次保持全国前三，新能源汽车渗透率达到50%以上，产业集群总产出规模力争达到2万亿元。打造形成2家以上具备全球竞争力的整车龙头企业，零部件全国百强企业达到20家以上、全球百强企业达到5家以上。L3级及以上级别自动驾驶车型在城市范围内示范应用走在全国",
+        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwcm1751529.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "量子生物制药宣布最高300万美元总收益的有担保可转换债券单位非公开发行及首期交割完成",
+      "item": {
+        "id": "FL01",
+        "time": "2026-12-05 09:45:17",
+        "source": "新浪7×24",
+        "title": "量子生物制药宣布最高300万美元总收益的有担保可转换债券单位非公开发行及首期交割完成。",
+        "summary": "量子生物制药宣布最高300万美元总收益的有担保可转换债券单位非公开发行及首期交割完成。",
+        "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwcm1764303.d.html",
         "category": "国内快讯/地缘宏观",
         "raw_price": null
       },
