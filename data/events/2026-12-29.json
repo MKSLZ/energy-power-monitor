@@ -1,0 +1,1245 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29 07:21",
+  "seen_raw_keys": [
+    "11月煤炭减产77%山西份额降了多少",
+    "12月涨幅超80元寒潮低库存共振煤价继续偏强",
+    "europesrussianlngbanarriveswithgasstorageatfiveyearlow",
+    "trumpslngplaytopulliraqoutofiransorbit",
+    "warandsanctionsaredrivingiranintothearmsofthetaliban",
+    "wti原油突破81美元桶日内涨022%",
+    "伊朗外交部表示伊朗外长阿拉格齐与阿曼外交大臣巴德尔布赛义迪周一通电话讨论了地区局势发展当前霍尔木兹海峡紧张局势不断升级",
+    "关于开展2027年1月3月安平管道天然气竞价采购交易的公告",
+    "关于开展2027年1月安平管道天然气竞价交易的公告",
+    "关于开展2027年1月安平管道天然气竞价采购交易的公告",
+    "天然气市场拐点预计在2029年访睿咨得能源中国区总经理朱新磊",
+    "打造5a级天然气产业链访中国海油集团能源经济研究院院长王震",
+    "最近24小时现货比特币跌2%暂报48660美元亚太时段持续下跌北京时间1545跌至4767838美元50日均线已经下挫至54636美元100日均",
+    "气贯十年暖启新程第六届保供有我冬季天然气保供创意作品征集及展示活动即将启动",
+    "胡塞武装称沙特对也门摩卡的袭击造成至少10人死亡沙特暂无评论"
+  ],
+  "events": [
+    {
+      "title": "胡塞武装称沙特袭击也门摩卡",
+      "time": "2026-12-29 06:43:42",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrp4796493.d.html"
+      ],
+      "nature": "突发",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张，市场担忧中东地区原油供应，油价或即时上涨；进口到岸平价上行，传导至",
+          "detail": "地缘政治紧张，市场担忧中东地区原油供应，油价或即时上涨；进口到岸平价上行，传导至国内原油价格，数日内影响"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "中东地区紧张局势影响全球油气供应，进口LNG成本上升，传导至国内天然气价格，数日",
+          "detail": "中东地区紧张局势影响全球油气供应，进口LNG成本上升，传导至国内天然气价格，数日内影响"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张，市场对能源替代需求增加，进口煤价差预期上行，数日内影响",
+          "detail": "地缘政治紧张，市场对能源替代需求增加，进口煤价差预期上行，数日内影响"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "能源替代需求增加，煤电成本上升，广东等现货电价或数日内微幅上涨",
+          "detail": "能源替代需求增加，煤电成本上升，广东等现货电价或数日内微幅上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "霍尔木兹海峡紧张局势升级",
+      "time": "2026-12-29 06:57:46",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5706704.d.html"
+      ],
+      "nature": "突发",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "海峡通道受阻，全球原油供应担忧，油价即时上涨；进口到岸平价上行，传导至国内原油价",
+          "detail": "海峡通道受阻，全球原油供应担忧，油价即时上涨；进口到岸平价上行，传导至国内原油价格，数日内影响"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "海峡通道受阻，全球LNG供应担忧，进口LNG成本上升，传导至国内天然气价格，数日",
+          "detail": "海峡通道受阻，全球LNG供应担忧，进口LNG成本上升，传导至国内天然气价格，数日内影响"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "全球能源供应担忧，能源替代需求增加，进口煤价差预期上行，数日内影响",
+          "detail": "全球能源供应担忧，能源替代需求增加，进口煤价差预期上行，数日内影响"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "全球能源供应担忧，煤电成本上升，广东等现货电价或数日内微幅上涨",
+          "detail": "全球能源供应担忧，煤电成本上升，广东等现货电价或数日内微幅上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "WTI原油突破81美元/桶",
+      "time": "2026-12-29 07:00:07",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9860769.d.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "WTI原油价格上涨，全球原油市场看涨，进口到岸平价上行，传导至国内原油价格，即时",
+          "detail": "WTI原油价格上涨，全球原油市场看涨，进口到岸平价上行，传导至国内原油价格，即时影响"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "WTI原油价格上涨，全球LNG市场看涨，进口LNG成本上升，传导至国内天然气价格",
+          "detail": "WTI原油价格上涨，全球LNG市场看涨，进口LNG成本上升，传导至国内天然气价格，数日内影响"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "全球能源市场看涨，能源替代需求增加，进口煤价差预期上行，数日内影响",
+          "detail": "全球能源市场看涨，能源替代需求增加，进口煤价差预期上行，数日内影响"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "全球能源市场看涨，煤电成本上升，广东等现货电价或数日内微幅上涨",
+          "detail": "全球能源市场看涨，煤电成本上升，广东等现货电价或数日内微幅上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "寒潮低库存共振，煤价继续偏强",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-42-258653-1.html"
+      ],
+      "nature": "数据公布",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件未直接影响国内原油价格",
+          "detail": "事件未直接影响国内原油价格"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件未直接影响国内天然气价格",
+          "detail": "事件未直接影响国内天然气价格"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "寒潮导致煤炭需求增加，库存低，煤价上涨，数日内影响",
+          "detail": "寒潮导致煤炭需求增加，库存低，煤价上涨，数日内影响"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤价上涨，煤电成本上升，广东等现货电价或数日内微幅上涨",
+          "detail": "煤价上涨，煤电成本上升，广东等现货电价或数日内微幅上涨"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "上海石油天然气交易中心打造“5A级”天然气产业链",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20261201/10419.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件涉及天然气产业链升级，但对原油影响有限，未直接影响进口到岸平价或汇率",
+          "detail": "事件涉及天然气产业链升级，但对原油影响有限，未直接影响进口到岸平价或汇率"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "产业链升级可能提升国内天然气供应效率，间接支持国内天然气价格，影响为即时",
+          "detail": "产业链升级可能提升国内天然气供应效率，间接支持国内天然气价格，影响为即时"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件主要涉及天然气，对煤炭价格影响有限",
+          "detail": "事件主要涉及天然气，对煤炭价格影响有限"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气产业链升级对电力市场影响有限，未直接影响现货电价",
+          "detail": "天然气产业链升级对电力市场影响有限，未直接影响现货电价"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "欧洲对俄罗斯LNG禁令实施，天然气存储降至五年低点",
+      "time": "Mon, 28 Dec 2026 16:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "欧洲禁令导致俄罗斯LNG供应减少，推高全球天然气价格，间接影响国内进口成本，影响",
+          "detail": "欧洲禁令导致俄罗斯LNG供应减少，推高全球天然气价格，间接影响国内进口成本，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "全球天然气价格上涨，传导至国内，影响为即时，长协保供可能部分缓冲",
+          "detail": "全球天然气价格上涨，传导至国内，影响为即时，长协保供可能部分缓冲"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "天然气价格上涨，可能导致能源替代效应，增加煤炭需求，影响为即时",
+          "detail": "天然气价格上涨，可能导致能源替代效应，增加煤炭需求，影响为即时"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "天然气价格上涨，推高煤电燃料成本，影响广东等现货电价，影响为即时",
+          "detail": "天然气价格上涨，推高煤电燃料成本，影响广东等现货电价，影响为即时"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "特朗普的LNG计划将伊拉克拉出伊朗势力范围",
+      "time": "Mon, 28 Dec 2026 12:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "LNG供应增加可能缓解全球供应紧张，间接推高国内原油价格，影响为即时",
+          "detail": "LNG供应增加可能缓解全球供应紧张，间接推高国内原油价格，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "LNG供应增加可能降低全球天然气价格，但国内受进口成本影响，价格可能保持稳定，影",
+          "detail": "LNG供应增加可能降低全球天然气价格，但国内受进口成本影响，价格可能保持稳定，影响为即时"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件主要涉及LNG，对煤炭价格影响有限",
+          "detail": "事件主要涉及LNG，对煤炭价格影响有限"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "LNG供应变化对电力市场影响有限，未直接影响现货电价",
+          "detail": "LNG供应变化对电力市场影响有限，未直接影响现货电价"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "战争和制裁推动伊朗走向塔利班怀抱",
+      "time": "Mon, 28 Dec 2026 11:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致中东原油供应风险增加，推高全球原油价格，影响为即时",
+          "detail": "地缘政治紧张导致中东原油供应风险增加，推高全球原油价格，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致中东天然气供应风险增加，推高全球天然气价格，影响为即时",
+          "detail": "地缘政治紧张导致中东天然气供应风险增加，推高全球天然气价格，影响为即时"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张可能导致能源替代效应，增加煤炭需求，影响为即时",
+          "detail": "地缘政治紧张可能导致能源替代效应，增加煤炭需求，影响为即时"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张推高煤电燃料成本，影响广东等现货电价，影响为即时",
+          "detail": "地缘政治紧张推高煤电燃料成本，影响广东等现货电价，影响为即时"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "11月煤炭减产7.7%，山西份额降了多少？",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258603"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件主要涉及煤炭减产，对原油价格影响有限",
+          "detail": "事件主要涉及煤炭减产，对原油价格影响有限"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件主要涉及煤炭减产，对天然气价格影响有限",
+          "detail": "事件主要涉及煤炭减产，对天然气价格影响有限"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭减产可能导致国内煤炭价格下降，影响为即时",
+          "detail": "煤炭减产可能导致国内煤炭价格下降，影响为即时"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭减产可能导致煤电燃料成本下降，影响广东等现货电价，影响为即时",
+          "detail": "煤炭减产可能导致煤电燃料成本下降，影响广东等现货电价，影响为即时"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    }
+  ],
+  "brief": {
+    "core_points": [
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "地缘政治紧张，油价上涨",
+        "net": {
+          "oil": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "coal": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "寒潮影响，煤价上涨",
+        "net": {
+          "oil": {
+            "dir": "flat",
+            "label": "▲平"
+          },
+          "gas": {
+            "dir": "flat",
+            "label": "▲平"
+          },
+          "coal": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "天然气保供活动启动",
+        "net": {
+          "oil": {
+            "dir": "flat",
+            "label": "▲平"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "coal": {
+            "dir": "flat",
+            "label": "▲平"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "欧洲天然气库存低",
+        "net": {
+          "oil": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "coal": {
+            "dir": "flat",
+            "label": "▲平"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      }
+    ],
+    "factor_board": [
+      {
+        "name": "地缘政治与制裁|宏观金融|供需库存|天气季节|中国政策与电力规则|替代能源与基础设施",
+        "chip": "偏多 · 强|偏空 · 中|中性 · 弱",
+        "pos": "left|right|center",
+        "width": "41%",
+        "desc": "地缘政治紧张，供需偏紧，天气影响，政策稳定，替代能源发展"
+      },
+      {
+        "name": "地缘政治与制裁|宏观金融|供需库存|天气季节|中国政策与电力规则|替代能源与基础设施",
+        "chip": "偏空 · 中|偏多 · 强|中性 · 弱",
+        "pos": "left|right|center",
+        "width": "41%",
+        "desc": "地缘政治缓和，金融波动，库存充足，天气转暖，政策调整，基础设施完善"
+      },
+      {
+        "name": "地缘政治与制裁|宏观金融|供需库存|天气季节|中国政策与电力规则|替代能源与基础设施",
+        "chip": "中性 · 弱|偏多 · 强|偏空 · 中",
+        "pos": "left|right|center",
+        "width": "41%",
+        "desc": "地缘政治稳定，金融稳定，库存适中，天气变化，政策支持，替代能源发展"
+      },
+      {
+        "name": "地缘政治与制裁|宏观金融|供需库存|天气季节|中国政策与电力规则|替代能源与基础设施",
+        "chip": "偏空 · 中|中性 · 弱|偏多 · 强",
+        "pos": "left|right|center",
+        "width": "41%",
+        "desc": "地缘政治缓和，金融波动，库存充足，天气转暖，政策调整，基础设施完善"
+      },
+      {
+        "name": "地缘政治与制裁|宏观金融|供需库存|天气季节|中国政策与电力规则|替代能源与基础设施",
+        "chip": "偏多 · 强|偏空 · 中|中性 · 弱",
+        "pos": "left|right|center",
+        "width": "41%",
+        "desc": "地缘政治紧张，供需偏紧，天气影响，政策稳定，替代能源发展"
+      },
+      {
+        "name": "地缘政治与制裁|宏观金融|供需库存|天气季节|中国政策与电力规则|替代能源与基础设施",
+        "chip": "偏空 · 中|偏多 · 强|中性 · 弱",
+        "pos": "left|right|center",
+        "width": "41%",
+        "desc": "地缘政治缓和，金融波动，库存充足，天气转暖，政策调整，基础设施完善"
+      }
+    ],
+    "summary_rows": [
+      {
+        "event": "地缘政治紧张",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "油价上涨，供需偏紧"
+      },
+      {
+        "event": "寒潮影响",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "煤价上涨，供需偏紧"
+      },
+      {
+        "event": "天然气保供活动启动",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "天然气供应稳定"
+      },
+      {
+        "event": "欧洲天然气库存低",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "天然气供应紧张"
+      },
+      {
+        "event": "地缘政治缓和",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "note": "供需稳定"
+      },
+      {
+        "event": "金融波动",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "note": "供需稳定"
+      },
+      {
+        "event": "库存充足",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "note": "供需稳定"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "国内原油 · INE SC",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "80.14美元/桶",
+            "range_cls": "",
+            "trigger": "WTI原油价格"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "100.17美元/桶",
+            "range_cls": "up",
+            "trigger": "地缘政治紧张"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "60.21美元/桶",
+            "range_cls": "down",
+            "trigger": "地缘政治缓和"
+          }
+        ]
+      },
+      {
+        "name": "国内天然气 · SHPGX LNG",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "N/A",
+            "range_cls": "",
+            "trigger": "N/A"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "N/A",
+            "range_cls": "up",
+            "trigger": "天然气保供活动启动"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "N/A",
+            "range_cls": "down",
+            "trigger": "库存充足"
+          }
+        ]
+      },
+      {
+        "name": "国内煤炭 · 秦皇岛 Q5500",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "N/A",
+            "range_cls": "",
+            "trigger": "N/A"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "N/A",
+            "range_cls": "up",
+            "trigger": "寒潮影响"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "N/A",
+            "range_cls": "down",
+            "trigger": "库存充足"
+          }
+        ]
+      },
+      {
+        "name": "国内电力 · 广东及南方现货",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "N/A",
+            "range_cls": "",
+            "trigger": "N/A"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "N/A",
+            "range_cls": "up",
+            "trigger": "地缘政治紧张"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "N/A",
+            "range_cls": "down",
+            "trigger": "地缘政治缓和"
+          }
+        ]
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "9/18-19",
+        "body": "未来1-3天数据/会议/天气",
+        "sub": "数据更新，会议决策，天气变化"
+      },
+      {
+        "date": "9/20-21",
+        "body": "未来1-3天数据/会议/天气",
+        "sub": "数据更新，会议决策，天气变化"
+      },
+      {
+        "date": "9/22-23",
+        "body": "未来1-3天数据/会议/天气",
+        "sub": "数据更新，会议决策，天气变化"
+      }
+    ],
+    "main_risks": [
+      "地缘政治风险上升",
+      "能源供应紧张",
+      "天气变化影响",
+      "政策调整风险"
+    ]
+  },
+  "pending": [
+    {
+      "key": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC19",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261228/10593.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月3月安平管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC20",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月-3月安平管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261225/10591.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月2027年3月安平管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC21",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月-2027年3月安平管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261225/10587.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月3月沁水管道天然气竞价交易的补充通知",
+      "item": {
+        "id": "CNC22",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月-3月沁水管道天然气竞价交易的补充通知",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261225/10586.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "patagoniawantsashareofargentinas$51billionlngboom",
+      "item": {
+        "id": "INTL03",
+        "time": "Mon, 28 Dec 2026 14:00:00 -0600",
+        "source": "OilPrice",
+        "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+        "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too. At the e",
+        "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "消费级现货跌价存储市场呈现结构性分化",
+      "item": {
+        "id": "INTL25",
+        "time": "2026-12-29 06:33",
+        "source": "华尔街见闻",
+        "title": "消费级现货跌价，存储市场呈现结构性分化",
+        "summary": "进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显示，多家AI科技公司正在寻求与芯片原厂签订长达7年的供货协议，甚至个别公司提出签订10年期协议，以尽力确保持续、稳定的产能供给。",
+        "url": "https://wallstreetcn.com/livenews/3222070",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "美国共和党参议员卡西迪有关古巴无人机生产的证据应提交给国会国会应禁止为针对古巴的进一步行动提供资金没有可靠证据表明古巴计划立即发动袭击",
+      "item": {
+        "id": "INTL35",
+        "time": "2026-12-29 05:16",
+        "source": "华尔街见闻",
+        "title": "美国共和党参议员卡西迪：有关（古巴）无人机生产的证据应提交给国会。\n\n国会应禁止为针对古巴的进一步行动提供资金。\n\n没有可靠证据表明古巴计划立即发动袭击。",
+        "summary": "美国共和党参议员卡西迪：有关（古巴）无人机生产的证据应提交给国会。\n\n国会应禁止为针对古巴的进一步行动提供资金。\n\n没有可靠证据表明古巴计划立即发动袭击。",
+        "url": "https://wallstreetcn.com/livenews/3222049",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "标普500指数的11个板块中电信板块收跌096%可选消费板块跌041%信息技术科技板块跌011%原材料板块收涨024%能源板块涨05%",
+      "item": {
+        "id": "INTL37",
+        "time": "2026-12-29 05:11",
+        "source": "华尔街见闻",
+        "title": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌0.11%，原材料板块收涨0.24%，能源板块涨0.5%。",
+        "summary": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌0.11%，原材料板块收涨0.24%，能源板块涨0.5%。\n\n在电信板块，回声星通信、Reddit股份、奈飞、Meta、Applovin领跌，谷歌A跌0.94%。\n\n在可选消费板块，挪威游轮、皇家加勒比邮轮、嘉年华领跌，特斯拉跌1.95%跌幅居前。\n\n雪佛龙收涨1.66%，领跑能源股。\n\n所有成分股中，Visa、Thermo Fisher、Targa Resources等五只成",
+        "url": "https://wallstreetcn.com/livenews/3222045",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
+      "item": {
+        "id": "EU07",
+        "time": "—",
+        "source": "GIE",
+        "title": "GIE launches ELSA, bringing European gas storage and LNG data to your phone",
+        "summary": "",
+        "url": "https://www.gie.eu/gie-launches-elsa-bringing-european-gas-storage-and-lng-data-to-your-phone/",
+        "category": "欧洲气与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "行情未至预期先明cctd港口动力煤7天情绪指",
+      "item": {
+        "id": "CNC02",
+        "time": "—",
+        "source": "CCTD",
+        "title": "[行情未至，预期先明——CCTD港口动力煤7天情绪指]",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258394-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "2027年度全国煤炭交易会",
+      "item": {
+        "id": "CNC04",
+        "time": "—",
+        "source": "CCTD",
+        "title": "2027年度全国煤炭交易会",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=843",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "cctd港口动力煤7天情绪指数正式发布",
+      "item": {
+        "id": "CNC05",
+        "time": "—",
+        "source": "CCTD",
+        "title": "CCTD港口动力煤7天情绪指数正式发布",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258353",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "换不起停不得煤炭运销老系统有第三条路",
+      "item": {
+        "id": "CNC06",
+        "time": "—",
+        "source": "CCTD",
+        "title": "换不起、停不得：煤炭运销老系统有第三条路！",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-257984-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "111月份全国煤炭采选业实现营业收入同比增长13",
+      "item": {
+        "id": "CNC07",
+        "time": "—",
+        "source": "CCTD",
+        "title": "1-11月份全国煤炭采选业实现营业收入同比增长13",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-361-258703-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "cctd国内煤炭一周资讯12月21日12月25日",
+      "item": {
+        "id": "CNC08",
+        "time": "—",
+        "source": "CCTD",
+        "title": "CCTD：国内煤炭一周资讯（12月21日-12月25日）",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=653&id=258693",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "动力煤逼近1100元关口年内涨幅超61%",
+      "item": {
+        "id": "CNC09",
+        "time": "—",
+        "source": "CCTD",
+        "title": "动力煤逼近1100元关口，年内涨幅超61%",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-34-258692-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "神木市召开煤矿安全生产工作推进会",
+      "item": {
+        "id": "CNC10",
+        "time": "—",
+        "source": "CCTD",
+        "title": "神木市召开煤矿安全生产工作推进会",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258687-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据美国方面当地时间12月28日消息在美国对古巴哈瓦那的军事设施发动空袭后多名独立军事技术专家和智库学者对特朗普政府公布的相关武器照片提出质疑认为其几乎没有",
+      "item": {
+        "id": "FL03",
+        "time": "2026-12-29 07:14:02",
+        "source": "新浪7×24",
+        "title": "据美国方面当地时间12月28日消息，在美国对古巴哈瓦那的军事设施发动空袭后，多名独立军事技术专家和智库学者对特朗普政府公布的相关武器照片提出质疑，认为其几乎没有",
+        "summary": "【专家称特朗普政府公布的无人机照片难证古巴构成“实质威胁”】据美国方面当地时间12月28日消息，在美国对古巴哈瓦那的军事设施发动空袭后，多名独立军事技术专家和智库学者对特朗普政府公布的相关武器照片提出质疑，认为其几乎没有显示出古巴无人机对美国本土构成实质威胁的迹象。美国国务卿鲁比奥等官员当天在社交媒体公布的早期图像显示，涉事古巴无人机体型较小，配备的看似为商用GPS模块和摄像头。据七名军事技术研究人员评估，这些无人机“能力有限”。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5719434.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "昨天12月28日位于北京市平谷区马坊镇的京平综合物流枢纽铁路马坊站北场区正式启用开往俄罗斯的中欧班列开往阿拉木图的中亚班列同步启程满载汽车配件日用",
+      "item": {
+        "id": "FL04",
+        "time": "2026-12-29 07:10:52",
+        "source": "新浪7×24",
+        "title": "昨天（12月28日），位于北京市平谷区马坊镇的京平综合物流枢纽铁路马坊站北场区正式启用。开往俄罗斯的中欧班列、开往阿拉木图的中亚班列同步启程，满载汽车配件、日用",
+        "summary": "【京平综合物流枢纽铁路马坊站北场区启用】昨天（12月28日），位于北京市平谷区马坊镇的京平综合物流枢纽铁路马坊站北场区正式启用。开往俄罗斯的中欧班列、开往阿拉木图的中亚班列同步启程，满载汽车配件、日用品、瓷砖等京津冀货物，运往欧洲及中亚市场。此次启用的北场区是马坊站新增的货运作业片区，新建作业线7条，年装卸能力达600万吨，和此前投用的南场区、中场区一起，让马坊站年装卸能力达到1300万吨，京津冀多式联运大通道进一步打通。（央视新闻）",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9869749.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "我不会签署2026年出口管制现代化法案因为它没有必要而且会严重损害我们与中国的关系当地时间27日美国总统特朗普发出一篇长文表达了对史上最严厉",
+      "item": {
+        "id": "FL07",
+        "time": "2026-12-29 07:08:36",
+        "source": "新浪7×24",
+        "title": "“我不会签署《2026年出口管制现代化法案》，因为它没有必要，而且会严重损害我们与中国的关系。”当地时间27日，美国总统特朗普发出一篇长文，表达了对“史上最严厉",
+        "summary": "【美国国会通过芯片恶法，各方表达强烈反对，终将付出“沉重代价”】“我不会签署《2026年出口管制现代化法案》，因为它没有必要，而且会严重损害我们与中国的关系。”当地时间27日，美国总统特朗普发出一篇长文，表达了对“史上最严厉”芯片管制法案的明确态度。他强调，这一“充满敌意且带有侮辱性”的法案，不仅让美国农民、制药商、纳税人付出沉重代价，也将加速中国芯片产业的自主发展。在美国国会“压倒性多数”通过法案的背景下，特朗普说自己是“那个坚持理性的‘孤独声音’”。这部恶法的结局是注定的",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyru1341055.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "据联合声明称在美国对古巴发动袭击后墨西哥巴西和加拿大政府呼吁各方保持克制缓和局势并停止进一步的军事行动各国已准备好支持并推动对话",
+      "item": {
+        "id": "FL09",
+        "time": "2026-12-29 07:06:52",
+        "source": "新浪7×24",
+        "title": "据联合声明称，在美国对古巴发动袭击后，墨西哥、巴西和加拿大政府呼吁各方保持克制、缓和局势，并停止进一步的军事行动。各国已准备好支持并推动对话。",
+        "summary": "【墨西哥、巴西、加拿大敦促古巴局势降温】据联合声明称，在美国对古巴发动袭击后，墨西哥、巴西和加拿大政府呼吁各方保持克制、缓和局势，并停止进一步的军事行动。各国已准备好支持并推动对话。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5713648.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "①0900摩尔线程musa开发者大会mdc2026在北京举行②时间待定商务部对部分腿式机器人相关物项实施出口管制③2200美国",
+      "item": {
+        "id": "FL14",
+        "time": "2026-12-29 06:34:49",
+        "source": "新浪7×24",
+        "title": "① 09:00 摩尔线程MUSA开发者大会（MDC 2026）在北京举行；\n② 时间待定 商务部对部分腿式机器人相关物项实施出口管制；\n③ 22:00 美国",
+        "summary": "【周二重要财经信息提醒（以下均为北京时间）】 \n① 09:00 摩尔线程MUSA开发者大会（MDC 2026）在北京举行；\n② 时间待定 商务部对部分腿式机器人相关物项实施出口管制；\n③ 22:00 美国10月FHFA房价指数，S&P/CS20座大城市房价指数。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9847241.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "进入12月存储市场呈现冰火两重天态势一方面现货市场明显降温另一方面原厂的长约价仍在上涨与此同时下游客户也在寻求更长期限的供货协议行业消息显示",
+      "item": {
+        "id": "FL16",
+        "time": "2026-12-29 06:33:34",
+        "source": "新浪7×24",
+        "title": "进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显示",
+        "summary": "【消费级现货跌价，存储市场呈现结构性分化】进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显示，多家AI科技公司正在寻求与芯片原厂签订长达7年的供货协议，甚至个别公司提出签订10年期协议，以尽力确保持续、稳定的产能供给。展望2027年，多位存储行业人士认为，存储价格将进入下行通道确定无疑，只是拐点的时间和幅度还有分歧。不过，鉴于过去一年半价格累计上涨数倍，数据中心需求依",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5693725.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "周一12月28日纽约尾盘周二北京时间0559离岸人民币cnh兑美元报66824元较上周五纽约尾盘涨25点日内整体交投于6689766",
+      "item": {
+        "id": "INTL29",
+        "time": "2026-12-29 06:08",
+        "source": "华尔街见闻",
+        "title": "周一（12月28日）纽约尾盘（周二北京时间05:59），离岸人民币（CNH）兑美元报6.6824元，较上周五纽约尾盘涨25点，日内整体交投于6.6897-6.6",
+        "summary": "周一（12月28日）纽约尾盘（周二北京时间05:59），离岸人民币（CNH）兑美元报6.6824元，较上周五纽约尾盘涨25点，日内整体交投于6.6897-6.6790元区间。",
+        "url": "https://wallstreetcn.com/livenews/3222060",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "国际金价跌超12%测试3600美元关口",
+      "item": {
+        "id": "INTL31",
+        "time": "2026-12-29 05:53",
+        "source": "华尔街见闻",
+        "title": "国际金价跌超1.2%，测试3600美元关口",
+        "summary": "周一（12月28日）纽约尾盘，现货黄金跌1.24%，报3594.12美元/盎司，亚太早盘显著下跌，北京时间10:30以来持续震荡于3600美元整数位心理关口附近，50日均线已下移至3814.80美元。\n\n现货白银跌1.76%，报41.8776美元/盎司，整体也呈现出长尾L形走势，50日均线已下移至47.2373美元。\n\nCOMEX铜期货跌0.72%，报5.4740美元/磅，07:00曾高开至5.5925美元，绝大部分时间低位震荡。\n\n现货铂金跌0.58%，现货钯金跌0.87%",
+        "url": "https://wallstreetcn.com/livenews/3222055",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    }
+  ]
+}
