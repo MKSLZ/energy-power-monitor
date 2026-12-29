@@ -1,22 +1,37 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29 07:21",
+  "updated_at": "2026-12-29 16:17",
   "seen_raw_keys": [
+    "111月份全国煤炭采选业实现营业收入同比增长13",
     "11月煤炭减产77%山西份额降了多少",
     "12月涨幅超80元寒潮低库存共振煤价继续偏强",
+    "2027年度全国煤炭交易会",
+    "cctd国内煤炭一周资讯12月21日12月25日",
+    "cctd港口动力煤7天情绪指数正式发布",
     "europesrussianlngbanarriveswithgasstorageatfiveyearlow",
+    "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
+    "patagoniawantsashareofargentinas$51billionlngboom",
     "trumpslngplaytopulliraqoutofiransorbit",
     "warandsanctionsaredrivingiranintothearmsofthetaliban",
     "wti原油突破81美元桶日内涨022%",
     "伊朗外交部表示伊朗外长阿拉格齐与阿曼外交大臣巴德尔布赛义迪周一通电话讨论了地区局势发展当前霍尔木兹海峡紧张局势不断升级",
+    "关于开展2027年1月2027年3月安平管道天然气竞价交易的公告",
+    "关于开展2027年1月3月安平管道天然气竞价交易的公告",
     "关于开展2027年1月3月安平管道天然气竞价采购交易的公告",
+    "关于开展2027年1月3月沁水管道天然气竞价交易的补充通知",
     "关于开展2027年1月安平管道天然气竞价交易的公告",
     "关于开展2027年1月安平管道天然气竞价采购交易的公告",
+    "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
     "天然气市场拐点预计在2029年访睿咨得能源中国区总经理朱新磊",
     "打造5a级天然气产业链访中国海油集团能源经济研究院院长王震",
+    "换不起停不得煤炭运销老系统有第三条路",
     "最近24小时现货比特币跌2%暂报48660美元亚太时段持续下跌北京时间1545跌至4767838美元50日均线已经下挫至54636美元100日均",
+    "标普500指数的11个板块中电信板块收跌096%可选消费板块跌041%信息技术科技板块跌011%原材料板块收涨024%能源板块涨05%",
     "气贯十年暖启新程第六届保供有我冬季天然气保供创意作品征集及展示活动即将启动",
-    "胡塞武装称沙特对也门摩卡的袭击造成至少10人死亡沙特暂无评论"
+    "消费级现货跌价存储市场呈现结构性分化",
+    "美国共和党参议员卡西迪有关古巴无人机生产的证据应提交给国会国会应禁止为针对古巴的进一步行动提供资金没有可靠证据表明古巴计划立即发动袭击",
+    "胡塞武装称沙特对也门摩卡的袭击造成至少10人死亡沙特暂无评论",
+    "行情未至预期先明cctd港口动力煤7天情绪指"
   ],
   "events": [
     {
@@ -477,6 +492,108 @@
       "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
       "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
       "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+      "time": "Mon, 28 Dec 2026 14:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "阿根廷LNG市场增长可能提升进口LNG成本，间接推高国内天然气价格；数周内，国内",
+          "detail": "阿根廷LNG市场增长可能提升进口LNG成本，间接推高国内天然气价格；数周内，国内缓冲作用有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "阿根廷LNG市场增长可能提升进口LNG成本，间接推高国内天然气价格；数周内，国内",
+          "detail": "阿根廷LNG市场增长可能提升进口LNG成本，间接推高国内天然气价格；数周内，国内缓冲作用有限"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "阿根廷LNG商机对国内煤炭价格影响有限，国内长协保供稳定价格",
+          "detail": "阿根廷LNG商机对国内煤炭价格影响有限，国内长协保供稳定价格"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "天然气价格上涨将推高煤电燃料成本，广东等地区现货电价可能上升；数周内，国内缓冲作",
+          "detail": "天然气价格上涨将推高煤电燃料成本，广东等地区现货电价可能上升；数周内，国内缓冲作用有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌0.11%，原材料板块收涨0.24%，能源板块涨0.5%。",
+      "time": "2026-12-29 05:11",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3222045"
+      ],
+      "nature": "数据公布",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "能源板块上涨，可能反映国际原油市场乐观情绪，对国内原油价格有一定提振",
+          "detail": "能源板块上涨，可能反映国际原油市场乐观情绪，对国内原油价格有一定提振"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "能源板块上涨，可能反映国际天然气市场乐观情绪，对国内天然气价格有一定提振",
+          "detail": "能源板块上涨，可能反映国际天然气市场乐观情绪，对国内天然气价格有一定提振"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "能源板块上涨，可能反映国际煤炭市场乐观情绪，对动力煤价格有一定提振",
+          "detail": "能源板块上涨，可能反映国际煤炭市场乐观情绪，对动力煤价格有一定提振"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "能源板块上涨，可能反映国际电力市场乐观情绪，对电力价格有一定提振",
+          "detail": "能源板块上涨，可能反映国际电力市场乐观情绪，对电力价格有一定提振"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
     }
   ],
   "brief": {
@@ -892,216 +1009,6 @@
   },
   "pending": [
     {
-      "key": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
-      "item": {
-        "id": "CNC19",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261228/10593.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展2027年1月3月安平管道天然气竞价交易的公告",
-      "item": {
-        "id": "CNC20",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2027年1月-3月安平管道天然气竞价交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261225/10591.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展2027年1月2027年3月安平管道天然气竞价交易的公告",
-      "item": {
-        "id": "CNC21",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2027年1月-2027年3月安平管道天然气竞价交易的公告",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261225/10587.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "关于开展2027年1月3月沁水管道天然气竞价交易的补充通知",
-      "item": {
-        "id": "CNC22",
-        "time": "—",
-        "source": "上海石油天然气交易中心",
-        "title": "关于开展2027年1月-3月沁水管道天然气竞价交易的补充通知",
-        "summary": "",
-        "url": "http://www.shpgx.com/html/jygg/20261225/10586.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "patagoniawantsashareofargentinas$51billionlngboom",
-      "item": {
-        "id": "INTL03",
-        "time": "Mon, 28 Dec 2026 14:00:00 -0600",
-        "source": "OilPrice",
-        "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
-        "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too. At the e",
-        "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
-        "category": "供需库存",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "消费级现货跌价存储市场呈现结构性分化",
-      "item": {
-        "id": "INTL25",
-        "time": "2026-12-29 06:33",
-        "source": "华尔街见闻",
-        "title": "消费级现货跌价，存储市场呈现结构性分化",
-        "summary": "进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显示，多家AI科技公司正在寻求与芯片原厂签订长达7年的供货协议，甚至个别公司提出签订10年期协议，以尽力确保持续、稳定的产能供给。",
-        "url": "https://wallstreetcn.com/livenews/3222070",
-        "category": "供需库存",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "美国共和党参议员卡西迪有关古巴无人机生产的证据应提交给国会国会应禁止为针对古巴的进一步行动提供资金没有可靠证据表明古巴计划立即发动袭击",
-      "item": {
-        "id": "INTL35",
-        "time": "2026-12-29 05:16",
-        "source": "华尔街见闻",
-        "title": "美国共和党参议员卡西迪：有关（古巴）无人机生产的证据应提交给国会。\n\n国会应禁止为针对古巴的进一步行动提供资金。\n\n没有可靠证据表明古巴计划立即发动袭击。",
-        "summary": "美国共和党参议员卡西迪：有关（古巴）无人机生产的证据应提交给国会。\n\n国会应禁止为针对古巴的进一步行动提供资金。\n\n没有可靠证据表明古巴计划立即发动袭击。",
-        "url": "https://wallstreetcn.com/livenews/3222049",
-        "category": "地缘政治与制裁",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "标普500指数的11个板块中电信板块收跌096%可选消费板块跌041%信息技术科技板块跌011%原材料板块收涨024%能源板块涨05%",
-      "item": {
-        "id": "INTL37",
-        "time": "2026-12-29 05:11",
-        "source": "华尔街见闻",
-        "title": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌0.11%，原材料板块收涨0.24%，能源板块涨0.5%。",
-        "summary": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌0.11%，原材料板块收涨0.24%，能源板块涨0.5%。\n\n在电信板块，回声星通信、Reddit股份、奈飞、Meta、Applovin领跌，谷歌A跌0.94%。\n\n在可选消费板块，挪威游轮、皇家加勒比邮轮、嘉年华领跌，特斯拉跌1.95%跌幅居前。\n\n雪佛龙收涨1.66%，领跑能源股。\n\n所有成分股中，Visa、Thermo Fisher、Targa Resources等五只成",
-        "url": "https://wallstreetcn.com/livenews/3222045",
-        "category": "供需库存",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
-      "item": {
-        "id": "EU07",
-        "time": "—",
-        "source": "GIE",
-        "title": "GIE launches ELSA, bringing European gas storage and LNG data to your phone",
-        "summary": "",
-        "url": "https://www.gie.eu/gie-launches-elsa-bringing-european-gas-storage-and-lng-data-to-your-phone/",
-        "category": "欧洲气与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "行情未至预期先明cctd港口动力煤7天情绪指",
-      "item": {
-        "id": "CNC02",
-        "time": "—",
-        "source": "CCTD",
-        "title": "[行情未至，预期先明——CCTD港口动力煤7天情绪指]",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-176-258394-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "2027年度全国煤炭交易会",
-      "item": {
-        "id": "CNC04",
-        "time": "—",
-        "source": "CCTD",
-        "title": "2027年度全国煤炭交易会",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=843",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "cctd港口动力煤7天情绪指数正式发布",
-      "item": {
-        "id": "CNC05",
-        "time": "—",
-        "source": "CCTD",
-        "title": "CCTD港口动力煤7天情绪指数正式发布",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258353",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "换不起停不得煤炭运销老系统有第三条路",
-      "item": {
-        "id": "CNC06",
-        "time": "—",
-        "source": "CCTD",
-        "title": "换不起、停不得：煤炭运销老系统有第三条路！",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-176-257984-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "111月份全国煤炭采选业实现营业收入同比增长13",
-      "item": {
-        "id": "CNC07",
-        "time": "—",
-        "source": "CCTD",
-        "title": "1-11月份全国煤炭采选业实现营业收入同比增长13",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/show-361-258703-1.html",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
-      "key": "cctd国内煤炭一周资讯12月21日12月25日",
-      "item": {
-        "id": "CNC08",
-        "time": "—",
-        "source": "CCTD",
-        "title": "CCTD：国内煤炭一周资讯（12月21日-12月25日）",
-        "summary": "",
-        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=653&id=258693",
-        "category": "中国煤与电",
-        "raw_price": null
-      },
-      "attempts": 0
-    },
-    {
       "key": "动力煤逼近1100元关口年内涨幅超61%",
       "item": {
         "id": "CNC09",
@@ -1237,6 +1144,314 @@
         "summary": "周一（12月28日）纽约尾盘，现货黄金跌1.24%，报3594.12美元/盎司，亚太早盘显著下跌，北京时间10:30以来持续震荡于3600美元整数位心理关口附近，50日均线已下移至3814.80美元。\n\n现货白银跌1.76%，报41.8776美元/盎司，整体也呈现出长尾L形走势，50日均线已下移至47.2373美元。\n\nCOMEX铜期货跌0.72%，报5.4740美元/磅，07:00曾高开至5.5925美元，绝大部分时间低位震荡。\n\n现货铂金跌0.58%，现货钯金跌0.87%",
         "url": "https://wallstreetcn.com/livenews/3222055",
         "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗外长石油部一直在国家经济中发挥关键作用如今这一作用愈发重要我们的敌人一直试图给本国石油天然气以及能源产业制造阻碍与麻烦手段包括制裁封锁乃至实",
+      "item": {
+        "id": "FL06",
+        "time": "2026-12-29 16:10:04",
+        "source": "新浪7×24",
+        "title": "伊朗外长：“石油部一直在国家经济中发挥关键作用，如今这一作用愈发重要。我们的敌人一直试图给本国石油、天然气以及能源产业制造阻碍与麻烦，手段包括制裁、封锁，乃至实",
+        "summary": "【伊朗外长：目前石油出口面临诸多难题 外交部将全力配合石油部】伊朗外长：“石油部一直在国家经济中发挥关键作用，如今这一作用愈发重要。我们的敌人一直试图给本国石油、天然气以及能源产业制造阻碍与麻烦，手段包括制裁、封锁，乃至实体袭击和空袭。目前石油出口面临诸多难题，我们也就该问题开展了充分磋商。外交部以及我国所有驻外使领馆承诺，为本国各经济领域，尤其是能源领域和石油部提供支持与服务。我们已经调动驻外使领馆全部资源，扩大出口，保障国内各产业（包括石油产业）的需求，今天也就此作出多项",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvve9770634.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "anotherqatarilngcarrierhitinthestraitofhormuz",
+      "item": {
+        "id": "INTL01",
+        "time": "Tue, 29 Dec 2026 01:30:00 -0600",
+        "source": "OilPrice",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "summary": "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, the Peninsula reported",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "oilpricesriseasfreshtankerattacksrockthestraitofhormuz",
+      "item": {
+        "id": "INTL02",
+        "time": "Tue, 29 Dec 2026 00:30:00 -0600",
+        "source": "OilPrice",
+        "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+        "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writ",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "trumpsaysushastotalcontrolofhormuzasiranquestionswashingtonscommitmenttotalks",
+      "item": {
+        "id": "INTL14",
+        "time": "Tue, 29 Dec 2026 05:17:31 GMT",
+        "source": "CNBC 能源",
+        "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+        "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+        "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗外长表示美国袭击古巴无疑属于非法行为违背所有国际准则与国际法我们是第一个第一时间谴责这次袭击的国家此后诸多拉美欧洲国家以及联合国都表达了关切并予以",
+      "item": {
+        "id": "FL04",
+        "time": "2026-12-29 16:11:36",
+        "source": "新浪7×24",
+        "title": "伊朗外长表示：美国袭击古巴无疑属于非法行为，违背所有国际准则与国际法。我们是第一个第一时间谴责这次袭击的国家，此后诸多拉美、欧洲国家以及联合国都表达了关切并予以",
+        "summary": "【伊朗外长：国际社会应当认清，国际和平与安全的威胁根源就在美国】伊朗外长表示：美国袭击古巴无疑属于非法行为，违背所有国际准则与国际法。我们是第一个第一时间谴责这次袭击的国家，此后诸多拉美、欧洲国家以及联合国都表达了关切并予以谴责。该行为完全违反各项国际法，美国已然成为国际和平与安全的威胁。世界已经看清，美国政权具有侵略性、不守规矩，不遵守国际社会任何规则与法律，还谋求不能被接受的豁免特权。这一现状应当受到全世界的谴责，国际社会应当认清，国际和平与安全的威胁根源就在美国。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1825699.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "连续六年宁煤煤制油装置油化品产量突破400万",
+      "item": {
+        "id": "CNC08",
+        "time": "—",
+        "source": "CCTD",
+        "title": "连续六年——宁煤煤制油装置油化品产量突破400万",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-37-258715-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "国际能源署2026年全球煤炭产量首次下滑",
+      "item": {
+        "id": "CNC10",
+        "time": "—",
+        "source": "CCTD",
+        "title": "国际能源署：2026年全球煤炭产量首次下滑",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-113-258711-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展安平管道天然气竞价采购交易的公告",
+      "item": {
+        "id": "CNC16",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展安平管道天然气竞价采购交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261229/10612.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "云南能投公告称控股股东云南能源集团为老尖山风电场三期项目中选单位经其研究决定由公司全资子公司大姚云能投新能源开发有限公司作为开发主体执行该项目开发任务",
+      "item": {
+        "id": "FL11",
+        "time": "2026-12-29 16:02:04",
+        "source": "新浪7×24",
+        "title": "云南能投公告称，控股股东云南能源集团为老尖山风电场(三期)项目中选单位，经其研究决定，由公司全资子公司大姚云能投新能源开发有限公司作为开发主体执行该项目开发任务",
+        "summary": "【云南能投：拟由子公司投建老尖山风电场(三期)项目】云南能投公告称，控股股东云南能源集团为老尖山风电场(三期)项目中选单位，经其研究决定，由公司全资子公司大姚云能投新能源开发有限公司作为开发主体执行该项目开发任务。项目位于楚雄州大姚县，预计总装机容量11.25万千瓦，建设总工期12个月，已列入云南省2026年第一批新能源项目建设清单。目前项目正开展前期工作，尚需公司内部审议及政府部门核准，存在不确定性，预计对公司本年度财务状况、经营成果不构成重大影响。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1817447.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "theiranwartestedcryptohereshowdubaiandbitcoinfared",
+      "item": {
+        "id": "INTL17",
+        "time": "Tue, 29 Dec 2026 03:44:43 GMT",
+        "source": "CNBC 能源",
+        "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+        "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+        "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "创业板指回落翻绿此前一度涨超15%电池机场航运光伏设备板块跌幅居前",
+      "item": {
+        "id": "INTL26",
+        "time": "2026-12-29 13:55",
+        "source": "华尔街见闻",
+        "title": "创业板指回落翻绿，此前一度涨超1.5%，电池、机场航运、光伏设备板块跌幅居前。",
+        "summary": "创业板指回落翻绿，此前一度涨超1.5%，电池、机场航运、光伏设备板块跌幅居前。",
+        "url": "https://wallstreetcn.com/livenews/3222257",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "新加坡一些医院的网站在发现网络安全问题后暂时限制访问海峡时报",
+      "item": {
+        "id": "INTL27",
+        "time": "2026-12-29 13:31",
+        "source": "华尔街见闻",
+        "title": "新加坡一些医院的网站在发现网络安全问题后暂时限制访问。（海峡时报）",
+        "summary": "新加坡一些医院的网站在发现网络安全问题后暂时限制访问。（海峡时报）",
+        "url": "https://wallstreetcn.com/livenews/3222249",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "1120元吨动力煤高点已近",
+      "item": {
+        "id": "CNC01",
+        "time": "—",
+        "source": "CCTD",
+        "title": "1120元/吨！动力煤高点已近？",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-42-258707-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "湖南娄底推进煤矿三个一批分类处置",
+      "item": {
+        "id": "CNC07",
+        "time": "—",
+        "source": "CCTD",
+        "title": "湖南娄底：推进煤矿“三个一批”分类处置",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258717-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "陕煤小保当矿业一号煤矿2400万吨年产能核增获批",
+      "item": {
+        "id": "CNC09",
+        "time": "—",
+        "source": "CCTD",
+        "title": "陕煤小保当矿业一号煤矿2400万吨/年产能核增获批",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-22-258713-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "宁波富达公告称公司第十二届董事会第六次会议审议通过议案同意子公司蒙自瀛洲水泥有限责任公司实施生物质燃料替代部分燃煤项目项目总投资额279230万元建设",
+      "item": {
+        "id": "FL03",
+        "time": "2026-12-29 16:14:43",
+        "source": "新浪7×24",
+        "title": "宁波富达公告称，公司第十二届董事会第六次会议审议通过议案，同意子公司蒙自瀛洲水泥有限责任公司实施生物质燃料替代部分燃煤项目，项目总投资额2792.30万元，建设",
+        "summary": "【宁波富达：子公司拟投建生物质燃料替代燃煤项目】宁波富达公告称，公司第十二届董事会第六次会议审议通过议案，同意子公司蒙自瀛洲水泥有限责任公司实施生物质燃料替代部分燃煤项目，项目总投资额2792.30万元，建设期6个月，投产后有助于降低水泥板块燃煤消耗和能源成本、减少二氧化碳排放，本次投资不会对公司本期及未来财务状况和经营成果产生重大影响。会议同时审议通过了公司2027年度“提质增效重回报”2.0行动方案。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvk1247567.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "有投资者在互动平台向嘉化能源600273sh提问目前公司pvc负荷多少12月29日公司回答表示公司乙烯法pvc年产能60万吨与公司烧碱产业配套",
+      "item": {
+        "id": "FL07",
+        "time": "2026-12-29 16:08:25",
+        "source": "新浪7×24",
+        "title": "有投资者在互动平台向嘉化能源（600273.SH）提问，目前公司PVC负荷多少。12月29日，公司回答表示，公司乙烯法PVC年产能60万吨，与公司烧碱产业配套。",
+        "summary": "【嘉化能源：公司乙烯法PVC年产能60万吨，与公司烧碱产业配套】有投资者在互动平台向嘉化能源（600273.SH）提问，目前公司PVC负荷多少。12月29日，公司回答表示，公司乙烯法PVC年产能60万吨，与公司烧碱产业配套。由于成本倒挂，目前仅保持部分产能生产。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvk1242807.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "集泰股份公告称公司2022年向特定对象发行a股股票募投项目年产17万吨高性能聚氨酯新能源胶1484万吨有机硅新能源密封胶02万吨核心助剂建设项目",
+      "item": {
+        "id": "FL12",
+        "time": "2026-12-29 16:01:56",
+        "source": "新浪7×24",
+        "title": "集泰股份公告称，公司2022年向特定对象发行A股股票募投项目“年产1.7万吨高性能聚氨酯新能源胶、1.484万吨有机硅新能源密封胶、0.2万吨核心助剂建设项目”",
+        "summary": "【集泰股份：募投项目整体达到预定可使用状态】集泰股份公告称，公司2022年向特定对象发行A股股票募投项目“年产1.7万吨高性能聚氨酯新能源胶、1.484万吨有机硅新能源密封胶、0.2万吨核心助剂建设项目”整体已达到预定可使用状态。该项目募集资金净额为1.53亿元，投资总额3.94亿元。其中年产1.484万吨有机硅新能源密封胶、年产0.2万吨核心助剂子项目已于2025年完工转固并投产；年产1.7万吨高性能聚氨酯新能源胶子项目已完成建设及设备安装调试，具备正常生产条件。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvh5610620.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "中船科技公告公司此前披露子公司中船风电清洁能源科技北京有限公司在产权交易所公开挂牌转让持有的中船风电兴城清洁能源开发有限公司100%股权及相关债权近",
+      "item": {
+        "id": "FL14",
+        "time": "2026-12-29 16:00:33",
+        "source": "新浪7×24",
+        "title": "中船科技公告，公司此前披露子公司中船风电清洁能源科技（北京）有限公司在产权交易所公开挂牌转让持有的中船风电（兴城）清洁能源开发有限公司100%股权及相关债权。近",
+        "summary": "【中船科技：全资子公司兴城公司100%股权出售完成工商变更登记】中船科技公告，公司此前披露子公司中船风电清洁能源科技（北京）有限公司在产权交易所公开挂牌转让持有的中船风电（兴城）清洁能源开发有限公司100%股权及相关债权。近日，兴城公司100%股权出售事宜已全部完成，上述股权所涉及的工商变更登记已办理完毕。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvk1235546.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "欧元兑美元跌至2025年3月以来新低最新下跌01%报10662美元",
+      "item": {
+        "id": "INTL20",
+        "time": "2026-12-29 16:09",
+        "source": "华尔街见闻",
+        "title": "欧元兑美元跌至2025年3月以来新低，最新下跌0.1%，报1.0662美元。",
+        "summary": "欧元兑美元跌至2025年3月以来新低，最新下跌0.1%，报1.0662美元。",
+        "url": "https://wallstreetcn.com/livenews/3222340",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "欧元兑美元eurusd续刷2025年3月以来新低报10662",
+      "item": {
+        "id": "FL08",
+        "time": "2026-12-29 16:07:46",
+        "source": "新浪7×24",
+        "title": "欧元兑美元EUR/USD续刷2025年3月以来新低，报1.0662。",
+        "summary": "欧元兑美元EUR/USD续刷2025年3月以来新低，报1.0662。",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvh5616224.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "中央纪委国家监委网站12月29日通报据湖南省纪委监委消息经湖南省委批准湖南省纪委监委对湖南省港航水利集团有限公司原党委委员湖南省水利水电勘测设计规划研究",
+      "item": {
+        "id": "FL13",
+        "time": "2026-12-29 16:01:33",
+        "source": "新浪7×24",
+        "title": "中央纪委国家监委网站12月29日通报，据湖南省纪委监委消息：经湖南省委批准，湖南省纪委监委对湖南省港航水利集团有限公司原党委委员，湖南省水利水电勘测设计规划研究",
+        "summary": "【湖南省港航水利集团有限公司原董事长周新章被“双开”】中央纪委国家监委网站12月29日通报，据湖南省纪委监委消息：经湖南省委批准，湖南省纪委监委对湖南省港航水利集团有限公司原党委委员，湖南省水利水电勘测设计规划研究总院有限公司原党委书记、董事长、总经理周新章严重违纪违法问题进行了立案审查调查。经查，周新章丧失理想信念，背弃初心使命，与他人串供、转移、隐匿证据，对抗组织审查；无视中央八项规定精神，违规收受礼金；组织原则缺失，不按规定报告个人有关事项；廉洁底线失守，利用职权帮助亲",
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvk1236413.d.html",
+        "category": "国内快讯/地缘宏观",
         "raw_price": null
       },
       "attempts": 0
