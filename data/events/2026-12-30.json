@@ -1,0 +1,1327 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30 01:57",
+  "seen_raw_keys": [
+    "anotherqatarilngcarrierhitinthestraitofhormuz",
+    "brentnear$90russianoilbelow$50asdiscountshitrecords",
+    "hormuztensionskeepbrentabove$90intoyearend",
+    "tankergiantsrakein$27billionashormuzcrisissendsratessoaring",
+    "trumpsaysushastotalcontrolofhormuzasiranquestionswashingtonscommitmenttotalks",
+    "wti原油日内跌1%现报7909美元桶",
+    "wti原油日内跌幅达10%报7909美元桶纽约金日内跌幅达10%报356705美元盎司",
+    "中国石油天然气股份有限公司天津销售分公司关于开展2027年1月成品油常态化竞价交易的公告",
+    "伊朗军方一小时前一艘失控油轮在霍尔木兹海峡东部海域与一枚水雷相撞后起火",
+    "关于开展中海石油气电集团浙江分公司lng运力竞价交易的公告",
+    "打造5a级天然气产业链访中国海油集团能源经济研究院院长王震",
+    "据伊朗媒体farsnews伊朗革命卫队称约一小时前一艘违规油轮在霍尔木兹海峡东部触雷后起火伊朗革命卫队称约一小时前一艘违规油轮在霍尔木兹海峡东部触",
+    "明晟公司msci北欧国家指数涨01%报41322点创至少一年来收盘新高在十个板块中北欧金融板块涨幅最大石油和天然气公司varenergi",
+    "气贯十年暖启新程第六届保供有我冬季天然气保供创意作品征集及展示活动即将启动",
+    "胡塞武装称过去24小时内沙特对民用设施发动了238次空袭和导弹袭击上述袭击已造成数十人伤亡其中包括妇女和儿童自冲突升级以来沙特美国联军累计发动的空"
+  ],
+  "events": [
+    {
+      "title": "伊朗油轮在霍尔木兹海峡触雷起火",
+      "time": "2026-12-30 01:45",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3222775"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹海峡事件引发市场对原油供应中断担忧，外盘油价上涨，传导至国内原油价格，即",
+          "detail": "霍尔木兹海峡事件引发市场对原油供应中断担忧，外盘油价上涨，传导至国内原油价格，即时影响；国内长协保供稳定，影响有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "事件可能影响中东地区油气供应，进而推高进口LNG成本，传导至国内天然气价格，数日",
+          "detail": "事件可能影响中东地区油气供应，进而推高进口LNG成本，传导至国内天然气价格，数日内影响；国内长协保供稳定，影响有限"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "事件可能引发市场对能源供应安全的担忧，间接推高煤炭价格，数日内影响；国内长协保供",
+          "detail": "事件可能引发市场对能源供应安全的担忧，间接推高煤炭价格，数日内影响；国内长协保供稳定，影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "事件可能引发市场对能源供应安全的担忧，间接推高煤电燃料成本，影响广东等现货电价，",
+          "detail": "事件可能引发市场对能源供应安全的担忧，间接推高煤电燃料成本，影响广东等现货电价，数日内影响；国内长协保供稳定，影响有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "沙特对民用设施发动空袭和导弹袭击",
+      "time": "2026-12-30 01:23:16",
+      "source": "新浪7×24",
+      "url": [
+        "—"
+      ],
+      "nature": "突发",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "沙特冲突升级，引发市场对中东地区原油供应担忧，外盘油价上涨，传导至国内原油价格，",
+          "detail": "沙特冲突升级，引发市场对中东地区原油供应担忧，外盘油价上涨，传导至国内原油价格，即时影响；国内长协保供稳定，影响有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "沙特冲突可能影响中东地区油气供应，进而推高进口LNG成本，传导至国内天然气价格，",
+          "detail": "沙特冲突可能影响中东地区油气供应，进而推高进口LNG成本，传导至国内天然气价格，数日内影响；国内长协保供稳定，影响有限"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "沙特冲突可能引发市场对能源供应安全的担忧，间接推高煤炭价格，数日内影响；国内长协",
+          "detail": "沙特冲突可能引发市场对能源供应安全的担忧，间接推高煤炭价格，数日内影响；国内长协保供稳定，影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "沙特冲突可能引发市场对能源供应安全的担忧，间接推高煤电燃料成本，影响广东等现货电",
+          "detail": "沙特冲突可能引发市场对能源供应安全的担忧，间接推高煤电燃料成本，影响广东等现货电价，数日内影响；国内长协保供稳定，影响有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "卡塔尔油轮在霍尔木兹海峡遭袭",
+      "time": "Tue, 29 Dec 2026 01:30:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹海峡事件引发市场对原油供应中断担忧，外盘油价上涨，传导至国内原油价格，即",
+          "detail": "霍尔木兹海峡事件引发市场对原油供应中断担忧，外盘油价上涨，传导至国内原油价格，即时影响；国内长协保供稳定，影响有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "事件可能影响中东地区油气供应，进而推高进口LNG成本，传导至国内天然气价格，数日",
+          "detail": "事件可能影响中东地区油气供应，进而推高进口LNG成本，传导至国内天然气价格，数日内影响；国内长协保供稳定，影响有限"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "事件可能引发市场对能源供应安全的担忧，间接推高煤炭价格，数日内影响；国内长协保供",
+          "detail": "事件可能引发市场对能源供应安全的担忧，间接推高煤炭价格，数日内影响；国内长协保供稳定，影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "事件可能引发市场对能源供应安全的担忧，间接推高煤电燃料成本，影响广东等现货电价，",
+          "detail": "事件可能引发市场对能源供应安全的担忧，间接推高煤电燃料成本，影响广东等现货电价，数日内影响；国内长协保供稳定，影响有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "WTI原油日内跌幅达1.0%，报79.09美元/桶。",
+      "time": "2026-12-30 01:19",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3222765"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘WTI原油价格下跌，影响国内原油进口成本，导致国内原油价格下跌；数日内传导至",
+          "detail": "外盘WTI原油价格下跌，影响国内原油进口成本，导致国内原油价格下跌；数日内传导至国内市场，煤电燃料成本下降，广东等国内现货电价可能下降"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘原油价格下跌，传导至国内LNG进口成本，导致国内天然气价格下跌；数日内传导至",
+          "detail": "外盘原油价格下跌，传导至国内LNG进口成本，导致国内天然气价格下跌；数日内传导至国内市场，煤电燃料成本下降，广东等国内现货电价可能下降"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘原油价格下跌，间接影响进口煤价，国内煤炭价格可能下降；数日内传导至国内市场，",
+          "detail": "外盘原油价格下跌，间接影响进口煤价，国内煤炭价格可能下降；数日内传导至国内市场，煤电燃料成本下降，广东等国内现货电价可能下降"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘原油价格下跌，传导至国内煤电燃料成本，广东等国内现货电价可能下降；数日内传导",
+          "detail": "外盘原油价格下跌，传导至国内煤电燃料成本，广东等国内现货电价可能下降；数日内传导至国内市场，电价可能下降"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "WTI原油日内跌1%，现报79.09美元/桶。",
+      "time": "2026-12-30 01:18:18",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1069314.d.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘WTI原油价格下跌，影响国内原油进口成本，导致国内原油价格下跌；数日内传导至",
+          "detail": "外盘WTI原油价格下跌，影响国内原油进口成本，导致国内原油价格下跌；数日内传导至国内市场，煤电燃料成本下降，广东等国内现货电价可能下降"
+        },
+        "gas": {
+          "dir": "down",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘原油价格下跌，传导至国内LNG进口成本，导致国内天然气价格下跌；数日内传导至",
+          "detail": "外盘原油价格下跌，传导至国内LNG进口成本，导致国内天然气价格下跌；数日内传导至国内市场，煤电燃料成本下降，广东等国内现货电价可能下降"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘原油价格下跌，间接影响进口煤价，国内煤炭价格可能下降；数日内传导至国内市场，",
+          "detail": "外盘原油价格下跌，间接影响进口煤价，国内煤炭价格可能下降；数日内传导至国内市场，煤电燃料成本下降，广东等国内现货电价可能下降"
+        },
+        "power": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "外盘原油价格下跌，传导至国内煤电燃料成本，广东等国内现货电价可能下降；数日内传导",
+          "detail": "外盘原油价格下跌，传导至国内煤电燃料成本，广东等国内现货电价可能下降；数日内传导至国内市场，电价可能下降"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "气贯十年，暖启新程——第六届“保供有我”冬季天然气保供创意作品征集及展示活动即将启动",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20261214/10483.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "冬季天然气保供活动，对国内原油价格影响有限",
+          "detail": "冬季天然气保供活动，对国内原油价格影响有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "保供活动启动，可能增加国内天然气供应，短期内国内天然气价格可能上涨；数日内传导至",
+          "detail": "保供活动启动，可能增加国内天然气供应，短期内国内天然气价格可能上涨；数日内传导至国内市场，煤电燃料成本可能上升，广东等国内现货电价可能上升"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "保供活动对国内煤炭价格影响有限",
+          "detail": "保供活动对国内煤炭价格影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "保供活动可能增加国内天然气供应，短期内国内天然气价格可能上涨，导致煤电燃料成本可",
+          "detail": "保供活动可能增加国内天然气供应，短期内国内天然气价格可能上涨，导致煤电燃料成本可能上升，广东等国内现货电价可能上升；数日内传导至国内市场"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "上海石油天然气交易中心打造“5A级”天然气产业链",
+      "time": "—",
+      "source": "上海石油天然气交易中心",
+      "url": [
+        "http://www.shpgx.com/html/gsxw/20261201/10419.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件涉及天然气产业链升级，但对原油影响有限，未直接影响进口到岸平价、汇率或海运费",
+          "detail": "事件涉及天然气产业链升级，但对原油影响有限，未直接影响进口到岸平价、汇率或海运费"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "产业链升级可能提升国内天然气供应效率，降低成本，短期内对国内天然气价格有支撑作用",
+          "detail": "产业链升级可能提升国内天然气供应效率，降低成本，短期内对国内天然气价格有支撑作用，影响为即时"
+        },
+        "coal": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气产业链升级对煤炭需求影响有限，未直接影响进口煤价差或保供限产政策",
+          "detail": "天然气产业链升级对煤炭需求影响有限，未直接影响进口煤价差或保供限产政策"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "天然气产业链升级对电力市场影响有限，未直接影响广东等地区现货电价",
+          "detail": "天然气产业链升级对电力市场影响有限，未直接影响广东等地区现货电价"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2022 俄乌冲突推升 TTF 与进口 LNG 成本",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "Brent 近 $90，俄罗斯原油低于 $50，折扣创纪录",
+      "time": "Tue, 29 Dec 2026 11:30:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "国际油价上涨，推动国内原油进口到岸平价上升，影响为即时",
+          "detail": "国际油价上涨，推动国内原油进口到岸平价上升，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "国际油价上涨，带动进口LNG到岸成本上升，影响为即时",
+          "detail": "国际油价上涨，带动进口LNG到岸成本上升，影响为即时"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "国际油价上涨，预期将提升能源替代需求，推动国内煤炭价格上升，影响为数日",
+          "detail": "国际油价上涨，预期将提升能源替代需求，推动国内煤炭价格上升，影响为数日"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "国际油价上涨，推动煤电燃料成本上升，影响为数日",
+          "detail": "国际油价上涨，推动煤电燃料成本上升，影响为数日"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "霍尔木兹紧张局势使布伦特原油价格超过 $90 至年底",
+      "time": "Tue, 29 Dec 2026 10:15:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致原油供应中断风险上升，推动国内原油进口到岸平价上升，影响为即时",
+          "detail": "地缘政治紧张导致原油供应中断风险上升，推动国内原油进口到岸平价上升，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致LNG进口成本上升，影响为即时",
+          "detail": "地缘政治紧张导致LNG进口成本上升，影响为即时"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期将提升能源替代需求，推动国内煤炭价格上升，影响为数日",
+          "detail": "地缘政治紧张预期将提升能源替代需求，推动国内煤炭价格上升，影响为数日"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期将推动煤电燃料成本上升，影响为数日",
+          "detail": "地缘政治紧张预期将推动煤电燃料成本上升，影响为数日"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "油轮巨头收入达 270 亿美元，霍尔木兹危机推高运费",
+      "time": "Tue, 29 Dec 2026 05:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹危机推高海运费，增加国内原油进口成本，影响为即时",
+          "detail": "霍尔木兹危机推高海运费，增加国内原油进口成本，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹危机推高海运费，增加国内LNG进口成本，影响为即时",
+          "detail": "霍尔木兹危机推高海运费，增加国内LNG进口成本，影响为即时"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "霍尔木兹危机推高海运费，增加国内煤炭进口成本，影响为数日",
+          "detail": "霍尔木兹危机推高海运费，增加国内煤炭进口成本，影响为数日"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹危机推高海运费，增加国内煤炭进口成本，间接影响煤电燃料成本，影响为数日",
+          "detail": "霍尔木兹危机推高海运费，增加国内煤炭进口成本，间接影响煤电燃料成本，影响为数日"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "特朗普表示美国对霍尔木兹拥有“完全控制”，伊朗质疑华盛顿对谈判的承诺",
+      "time": "Tue, 29 Dec 2026 13:00:11 GMT",
+      "source": "CNBC 能源",
+      "url": [
+        "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致原油供应中断风险上升，推动国内原油进口到岸平价上升，影响为即时",
+          "detail": "地缘政治紧张导致原油供应中断风险上升，推动国内原油进口到岸平价上升，影响为即时"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致LNG进口成本上升，影响为即时",
+          "detail": "地缘政治紧张导致LNG进口成本上升，影响为即时"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期将提升能源替代需求，推动国内煤炭价格上升，影响为数日",
+          "detail": "地缘政治紧张预期将提升能源替代需求，推动国内煤炭价格上升，影响为数日"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张预期将推动煤电燃料成本上升，影响为数日",
+          "detail": "地缘政治紧张预期将推动煤电燃料成本上升，影响为数日"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    }
+  ],
+  "brief": {
+    "core_points": [
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "霍尔木兹海峡事件引发供应担忧",
+        "net": {
+          "oil": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "coal": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "WTI原油价格下跌",
+        "net": {
+          "oil": {
+            "dir": "down",
+            "label": "▼中"
+          },
+          "gas": {
+            "dir": "flat",
+            "label": "■"
+          },
+          "coal": {
+            "dir": "flat",
+            "label": "■"
+          },
+          "power": {
+            "dir": "flat",
+            "label": "■"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "中国保供增产政策",
+        "net": {
+          "oil": {
+            "dir": "flat",
+            "label": "■"
+          },
+          "gas": {
+            "dir": "flat",
+            "label": "■"
+          },
+          "coal": {
+            "dir": "down",
+            "label": "▼中"
+          },
+          "power": {
+            "dir": "flat",
+            "label": "■"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "北欧国家指数上涨",
+        "net": {
+          "oil": {
+            "dir": "up",
+            "label": "▲中"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲中"
+          },
+          "coal": {
+            "dir": "up",
+            "label": "▲中"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲中"
+          }
+        }
+      }
+    ],
+    "factor_board": [
+      {
+        "name": "地缘政治与制裁",
+        "chip": "偏多 · 强",
+        "pos": "left",
+        "width": "41%",
+        "desc": "霍尔木兹海峡事件引发供应担忧"
+      },
+      {
+        "name": "宏观金融",
+        "chip": "偏空 · 中",
+        "pos": "right",
+        "width": "41%",
+        "desc": "WTI原油价格下跌"
+      },
+      {
+        "name": "供需库存",
+        "chip": "中性 · 弱",
+        "pos": "center",
+        "width": "41%",
+        "desc": "中国保供增产政策"
+      },
+      {
+        "name": "天气季节",
+        "chip": "中性 · 弱",
+        "pos": "left",
+        "width": "41%",
+        "desc": "北欧国家指数上涨"
+      },
+      {
+        "name": "中国政策与电力规则",
+        "chip": "中性 · 弱",
+        "pos": "right",
+        "width": "41%",
+        "desc": "无相关事件"
+      },
+      {
+        "name": "替代能源与基础设施",
+        "chip": "中性 · 弱",
+        "pos": "center",
+        "width": "41%",
+        "desc": "无相关事件"
+      }
+    ],
+    "summary_rows": [
+      {
+        "event": "霍尔木兹海峡事件",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "供应担忧"
+      },
+      {
+        "event": "WTI原油价格下跌",
+        "oil": {
+          "txt": "▼中",
+          "cls": "down"
+        },
+        "gas": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "note": "价格下跌"
+      },
+      {
+        "event": "中国保供增产政策",
+        "oil": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "▼中",
+          "cls": "down"
+        },
+        "power": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "note": "保供增产"
+      },
+      {
+        "event": "北欧国家指数上涨",
+        "oil": {
+          "txt": "▲中",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲中",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲中",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲中",
+          "cls": "up"
+        },
+        "note": "指数上涨"
+      },
+      {
+        "event": "沙特空袭民用设施",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "冲突升级"
+      },
+      {
+        "event": "LNG运力竞价交易",
+        "oil": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "coal": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "power": {
+          "txt": "■",
+          "cls": "flat"
+        },
+        "note": "运力竞价"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "国内原油 · INE SC",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "霍尔木兹海峡事件引发供应担忧",
+            "range_cls": "",
+            "trigger": "供应担忧"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "WTI原油价格下跌",
+            "range_cls": "up",
+            "trigger": "价格下跌"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "中国保供增产政策",
+            "range_cls": "down",
+            "trigger": "保供增产"
+          }
+        ]
+      },
+      {
+        "name": "国内天然气 · SHPGX LNG",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "霍尔木兹海峡事件引发供应担忧",
+            "range_cls": "",
+            "trigger": "供应担忧"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "WTI原油价格下跌",
+            "range_cls": "up",
+            "trigger": "价格下跌"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "中国保供增产政策",
+            "range_cls": "down",
+            "trigger": "保供增产"
+          }
+        ]
+      },
+      {
+        "name": "国内煤炭 · 秦皇岛 Q5500",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "霍尔木兹海峡事件引发供应担忧",
+            "range_cls": "",
+            "trigger": "供应担忧"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "WTI原油价格下跌",
+            "range_cls": "up",
+            "trigger": "价格下跌"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "中国保供增产政策",
+            "range_cls": "down",
+            "trigger": "保供增产"
+          }
+        ]
+      },
+      {
+        "name": "国内电力 · 广东及南方现货",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "霍尔木兹海峡事件引发供应担忧",
+            "range_cls": "",
+            "trigger": "供应担忧"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "WTI原油价格下跌",
+            "range_cls": "up",
+            "trigger": "价格下跌"
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "中国保供增产政策",
+            "range_cls": "down",
+            "trigger": "保供增产"
+          }
+        ]
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "9/18-19",
+        "body": "霍尔木兹海峡事件引发供应担忧",
+        "sub": "供应担忧"
+      },
+      {
+        "date": "9/18-19",
+        "body": "WTI原油价格下跌",
+        "sub": "价格下跌"
+      },
+      {
+        "date": "9/18-19",
+        "body": "中国保供增产政策",
+        "sub": "保供增产"
+      }
+    ],
+    "main_risks": [
+      "霍尔木兹海峡事件引发供应担忧",
+      "WTI原油价格下跌",
+      "中国保供增产政策",
+      "北欧国家指数上涨"
+    ]
+  },
+  "pending": [
+    {
+      "key": "美国副总统万斯预计将于周二与以色列国家安全顾问齐希哈内格比会面讨论伊朗战争的持续及其他地区问题axios",
+      "item": {
+        "id": "INTL31",
+        "time": "2026-12-29 23:52",
+        "source": "华尔街见闻",
+        "title": "美国副总统万斯预计将于周二与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题。（Axios）",
+        "summary": "美国副总统万斯预计将于周二与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题。（Axios）",
+        "url": "https://wallstreetcn.com/livenews/3222737",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "11月煤炭减产77%山西份额降了多少",
+      "item": {
+        "id": "CNC03",
+        "time": "—",
+        "source": "CCTD",
+        "title": "11月煤炭减产 7.7%，山西份额降了多少？",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258603",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "天然气市场拐点预计在2029年访睿咨得能源中国区总经理朱新磊",
+      "item": {
+        "id": "CNC14",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "天然气市场拐点预计在2029年——访睿咨得能源中国区总经理朱新磊",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/gsxw/20261201/10420.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "中央气象台12月31日至1月2日寒潮影响中东部元旦假期全国大部以晴为主",
+      "item": {
+        "id": "WX13",
+        "time": "—",
+        "source": "中国气象局",
+        "title": "中央气象台：12月31日至1月2日寒潮影响中东部 元旦假期全国大部以晴为主",
+        "summary": "",
+        "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xzytq/202612/t20261229_8215914.html",
+        "category": "天气季节",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "荷兰天然气期货跌约36%",
+      "item": {
+        "id": "INTL19",
+        "time": "2026-12-30 00:49",
+        "source": "华尔街见闻",
+        "title": "荷兰天然气期货跌约3.6%",
+        "summary": "周二（12月29日）欧市尾盘，ICE英国天然气期货涨0.64%，报157.990便士/千卡，跳空高开之际、北京时间14:32刷新日高至168.870便士，随后持续回撤并一度转跌。\n\nTTF基准荷兰天然气期货跌3.57%，报64.121欧元/兆瓦时，14:07涨至69.524欧元刷新日高，之后持续下挫。\n\nICE欧盟碳排放交易许可（期货价格）跌1.93%，报84.99欧元/吨。",
+        "url": "https://wallstreetcn.com/livenews/3222755",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗外交部伊朗外长阿拉格齐与阿联酋外长阿卜杜拉本扎耶德阿勒纳赫扬于今日星期三下午举行电话会谈就伊阿双边议题及地区最新局势交换意见",
+      "item": {
+        "id": "INTL23",
+        "time": "2026-12-30 00:22",
+        "source": "华尔街见闻",
+        "title": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德·阿勒纳赫扬于今日（星期三）下午举行电话会谈，就伊阿双边议题及地区最新局势交换意见。",
+        "summary": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德·阿勒纳赫扬于今日（星期三）下午举行电话会谈，就伊阿双边议题及地区最新局势交换意见。",
+        "url": "https://wallstreetcn.com/livenews/3222748",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "安哥拉计划2月份将石油出口量提高至103万桶日",
+      "item": {
+        "id": "INTL25",
+        "time": "2026-12-30 00:15",
+        "source": "华尔街见闻",
+        "title": "安哥拉计划2月份将石油出口量提高至103万桶/日。",
+        "summary": "安哥拉计划2月份将石油出口量提高至103万桶/日。",
+        "url": "https://wallstreetcn.com/livenews/3222746",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "美国第三季度对墨西哥管道天然气出口创历史新高",
+      "item": {
+        "id": "INTL29",
+        "time": "2026-12-30 00:01",
+        "source": "华尔街见闻",
+        "title": "美国：第三季度对墨西哥管道天然气出口创历史新高",
+        "summary": "根据美国能源信息署（EIA）周二发布的一份分析，第三季度美国对墨西哥的管道天然气出口量创下历史新高，达到日均76亿立方英尺（bcf/day）。\n\nEIA指出，2025年墨西哥从美国进口了日均66亿立方英尺的天然气，占其国内需求的71%。",
+        "url": "https://wallstreetcn.com/livenews/3222740",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "连续六年宁煤煤制油装置油化品产量突破400万",
+      "item": {
+        "id": "CNC08",
+        "time": "—",
+        "source": "CCTD",
+        "title": "连续六年——宁煤煤制油装置油化品产量突破400万",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-37-258715-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "国际能源署2026年全球煤炭产量首次下滑",
+      "item": {
+        "id": "CNC10",
+        "time": "—",
+        "source": "CCTD",
+        "title": "国际能源署：2026年全球煤炭产量首次下滑",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-113-258711-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC16",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261229/10618.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展安平管道天然气竞价采购交易的公告",
+      "item": {
+        "id": "CNC19",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展安平管道天然气竞价采购交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261229/10612.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月安平管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC20",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月安平管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261228/10600.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月安平管道天然气竞价采购交易的公告",
+      "item": {
+        "id": "CNC21",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月安平管道天然气竞价采购交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261228/10597.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月3月安平管道天然气竞价采购交易的公告",
+      "item": {
+        "id": "CNC22",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月-3月安平管道天然气竞价采购交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261228/10596.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "现货黄金失守3550美元盎司日内跌125%",
+      "item": {
+        "id": "FL03",
+        "time": "2026-12-30 01:40:50",
+        "source": "新浪7×24",
+        "title": "现货黄金失守3550美元/盎司，日内跌1.25%。",
+        "summary": "现货黄金失守3550美元/盎司，日内跌1.25%。",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9603990.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "巴西国家石油公司表示梅罗油田的产量已超过每日80万桶",
+      "item": {
+        "id": "FL06",
+        "time": "2026-12-30 01:21:15",
+        "source": "新浪7×24",
+        "title": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。",
+        "summary": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9596930.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "iraqtruckscrudetosyriaashormuzattacksmount",
+      "item": {
+        "id": "INTL07",
+        "time": "Tue, 29 Dec 2026 06:30:00 -0600",
+        "source": "OilPrice",
+        "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+        "summary": "Iraq exported two crude oil cargoes from Syria in two months as Baghdad looks to reduce its dependence on the Strait of Hormuz with varied alternative routes, including trucking crude to a Syrian port for export. One Aframax tanker, the Min",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "阿联酋预计明年产量增加将推动油气gdp增长19%",
+      "item": {
+        "id": "INTL18",
+        "time": "2026-12-30 00:52",
+        "source": "华尔街见闻",
+        "title": "阿联酋预计明年产量增加将推动油气GDP增长19%。",
+        "summary": "阿联酋预计明年产量增加将推动油气GDP增长19%。",
+        "url": "https://wallstreetcn.com/livenews/3222757",
+        "category": "供需库存",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "gielauncheselsabringingeuropeangasstorageandlngdatatoyourphone",
+      "item": {
+        "id": "EU07",
+        "time": "—",
+        "source": "GIE",
+        "title": "GIE launches ELSA, bringing European gas storage and LNG data to your phone",
+        "summary": "",
+        "url": "https://www.gie.eu/gie-launches-elsa-bringing-european-gas-storage-and-lng-data-to-your-phone/",
+        "category": "欧洲气与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "1120元吨动力煤高点已近",
+      "item": {
+        "id": "CNC01",
+        "time": "—",
+        "source": "CCTD",
+        "title": "1120元/吨！动力煤高点已近？",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-42-258707-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "行情未至预期先明cctd港口动力煤7天情绪指",
+      "item": {
+        "id": "CNC02",
+        "time": "—",
+        "source": "CCTD",
+        "title": "[行情未至，预期先明——CCTD港口动力煤7天情绪指]",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258394-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "2027年度全国煤炭交易会",
+      "item": {
+        "id": "CNC04",
+        "time": "—",
+        "source": "CCTD",
+        "title": "2027年度全国煤炭交易会",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=843",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "cctd港口动力煤7天情绪指数正式发布",
+      "item": {
+        "id": "CNC05",
+        "time": "—",
+        "source": "CCTD",
+        "title": "CCTD港口动力煤7天情绪指数正式发布",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258353",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "换不起停不得煤炭运销老系统有第三条路",
+      "item": {
+        "id": "CNC06",
+        "time": "—",
+        "source": "CCTD",
+        "title": "换不起、停不得：煤炭运销老系统有第三条路！",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-257984-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    }
+  ]
+}
