@@ -1,0 +1,1174 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02 02:10",
+  "seen_raw_keys": [
+    "11月煤炭减产77%山西份额降了多少",
+    "europesnewrussiasanctionsrevealadeepersecurityfear",
+    "russiasbiggestarcticlngplantslowsbeforeeuban",
+    "一油轮在阿曼苏哈尔港以北海域遭袭发生爆炸",
+    "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+    "加沙地带多地遭以军袭击造成15人死亡",
+    "国家能源局煤炭司负责同志就煤矿智能化建设指",
+    "天然气市场拐点预计在2029年访睿咨得能源中国区总经理朱新磊",
+    "市场消息两名美国官员及另一名了解通话情况的消息人士透露美国总统特朗普周四与以色列总理加迪艾森科特通话讨论了伊朗问题",
+    "打造5a级天然气产业链访中国海油集团能源经济研究院院长王震",
+    "据两名美国官员以及另一位了解通话内情的消息人士透露特朗普总统周四与以色列总理加迪・艾森科特通电话双方就伊朗相关议题展开磋商特朗普及其顾问正就是否重启针对伊",
+    "据巴勒斯坦方面1月1日消息以军无人机当天晚些时候再度空袭加沙地带中部代尔拜拉赫造成1人死亡多人受伤自当天黎明以来加沙地带累计已有20人死亡巴勒斯坦副",
+    "气贯十年暖启新程第六届保供有我冬季天然气保供创意作品征集及展示活动即将启动",
+    "特朗普女婿库什纳表示这是25年多来首次整整一个日历年没有一枚火箭弹从加沙射入以色列这是历经多年苦难后一个令人鼓舞的里程碑2027年仍有许多工作要做以使这",
+    "美国称扣押数亿美元关联伊朗的加密货币资产"
+  ],
+  "events": [
+    {
+      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "time": "2027-01-01 19:36",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3224636"
+      ],
+      "nature": "突发",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "霍尔木兹海峡事件引发地缘政治紧张，可能导致原油供应中断，外盘油价上涨，传导至国内",
+          "detail": "霍尔木兹海峡事件引发地缘政治紧张，可能导致原油供应中断，外盘油价上涨，传导至国内原油价格，数日内影响显著；国内长协保供缓冲作用有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张导致原油价格上涨，间接推高进口LNG到岸成本，国内天然气价格跟随上涨",
+          "detail": "地缘政治紧张导致原油价格上涨，间接推高进口LNG到岸成本，国内天然气价格跟随上涨，数日内影响明显；国内长协保供和门站管制有一定缓冲作用"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "原油价格上涨，能源替代预期增强，进口煤价差预期扩大，秦皇岛动力煤价格可能上涨，数",
+          "detail": "原油价格上涨，能源替代预期增强，进口煤价差预期扩大，秦皇岛动力煤价格可能上涨，数日内影响有限；国内长协保供和进口限制有一定缓冲作用"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨，煤电度电燃料成本上升，广东等地区现货电价可能上涨，数日内影响明显；",
+          "detail": "油气价格上涨，煤电度电燃料成本上升，广东等地区现货电价可能上涨，数日内影响明显；容量电价和长协保供有一定缓冲作用"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "特朗普总统与以色列总理就伊朗相关议题展开磋商",
+      "time": "2027-01-02 01:40:47",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqms3883441.d.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "美以磋商伊朗议题可能加剧地缘政治紧张，外盘油价可能上涨，传导至国内原油价格，数日",
+          "detail": "美以磋商伊朗议题可能加剧地缘政治紧张，外盘油价可能上涨，传导至国内原油价格，数日内影响明显；国内长协保供缓冲作用有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "地缘政治紧张可能导致原油价格上涨，间接推高进口LNG到岸成本，国内天然气价格可能",
+          "detail": "地缘政治紧张可能导致原油价格上涨，间接推高进口LNG到岸成本，国内天然气价格可能上涨，数日内影响明显；国内长协保供和门站管制有一定缓冲作用"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "原油价格上涨，能源替代预期增强，进口煤价差预期扩大，秦皇岛动力煤价格可能上涨，数",
+          "detail": "原油价格上涨，能源替代预期增强，进口煤价差预期扩大，秦皇岛动力煤价格可能上涨，数日内影响有限；国内长协保供和进口限制有一定缓冲作用"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨，煤电度电燃料成本上升，广东等地区现货电价可能上涨，数日内影响明显；",
+          "detail": "油气价格上涨，煤电度电燃料成本上升，广东等地区现货电价可能上涨，数日内影响明显；容量电价和长协保供有一定缓冲作用"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "欧洲对俄罗斯的新制裁揭示更深层次的安全担忧",
+      "time": "Thu, 31 Dec 2026 04:36:51 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "对俄制裁可能影响俄罗斯原油出口，外盘油价可能上涨，传导至国内原油价格，数日内影响",
+          "detail": "对俄制裁可能影响俄罗斯原油出口，外盘油价可能上涨，传导至国内原油价格，数日内影响明显；国内长协保供缓冲作用有限"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "对俄制裁可能影响俄罗斯天然气出口，外盘天然气价格可能上涨，传导至国内天然气价格，",
+          "detail": "对俄制裁可能影响俄罗斯天然气出口，外盘天然气价格可能上涨，传导至国内天然气价格，数日内影响明显；国内长协保供和门站管制有一定缓冲作用"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "对俄制裁可能影响俄罗斯煤炭出口，进口煤价可能上涨，秦皇岛动力煤价格可能上涨，数日",
+          "detail": "对俄制裁可能影响俄罗斯煤炭出口，进口煤价可能上涨，秦皇岛动力煤价格可能上涨，数日内影响有限；国内长协保供和进口限制有一定缓冲作用"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气和煤炭价格上涨，煤电度电燃料成本上升，广东等地区现货电价可能上涨，数日内影响",
+          "detail": "油气和煤炭价格上涨，煤电度电燃料成本上升，广东等地区现货电价可能上涨，数日内影响明显；容量电价和长协保供有一定缓冲作用"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "俄罗斯最大的北极LNG工厂在欧盟禁令前放缓",
+      "time": "Wed, 30 Dec 2026 12:00:00 -0600",
+      "source": "OilPrice",
+      "url": [
+        "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "欧盟禁令导致LNG供应减少，进口到岸平价上升，国内原油价格受支撑；数周内，长协保",
+          "detail": "欧盟禁令导致LNG供应减少，进口到岸平价上升，国内原油价格受支撑；数周内，长协保供缓冲作用强"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "LNG供应减少，进口成本上升，国内天然气价格受支撑；数周内，长协保供缓冲作用强",
+          "detail": "LNG供应减少，进口成本上升，国内天然气价格受支撑；数周内，长协保供缓冲作用强"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "LNG价格上涨，替代发电成本上升，动力煤需求增加；数周内，长协保供缓冲作用中",
+          "detail": "LNG价格上涨，替代发电成本上升，动力煤需求增加；数周内，长协保供缓冲作用中"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "LNG和煤炭价格上涨，电煤成本上升，现货电价受支撑；数周内，长协保供缓冲作用中",
+          "detail": "LNG和煤炭价格上涨，电煤成本上升，现货电价受支撑；数周内，长协保供缓冲作用中"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "11月煤炭减产 7.7%，山西份额降了多少？",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258603"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "煤炭减产对原油市场影响有限，且国内原油市场受长协保供影响",
+          "detail": "煤炭减产对原油市场影响有限，且国内原油市场受长协保供影响"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "煤炭减产对天然气市场影响有限，且国内天然气市场受长协保供影响",
+          "detail": "煤炭减产对天然气市场影响有限，且国内天然气市场受长协保供影响"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭减产导致供应紧张，价格上升；数周内，长协保供缓冲作用中",
+          "detail": "煤炭减产导致供应紧张，价格上升；数周内，长协保供缓冲作用中"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤炭减产导致电煤成本上升，现货电价受支撑；数周内，长协保供缓冲作用中",
+          "detail": "煤炭减产导致电煤成本上升，现货电价受支撑；数周内，长协保供缓冲作用中"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "美国官员与以色列总理讨论伊朗问题",
+      "time": "2027-01-02 01:30:59",
+      "source": "新浪7×24",
+      "url": [
+        "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmw0086380.d.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "中东紧张局势升级，伊朗问题引发市场担忧，油价应声上涨；进口到岸平价上行，数日内传",
+          "detail": "中东紧张局势升级，伊朗问题引发市场担忧，油价应声上涨；进口到岸平价上行，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，现货电价跟涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "中东紧张局势影响全球油气供应，进口LNG到岸成本上升；国内天然气价格跟涨，数日内",
+          "detail": "中东紧张局势影响全球油气供应，进口LNG到岸成本上升；国内天然气价格跟涨，数日内传导至现货市场；煤电成本上升，现货电价跟涨"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "中东紧张局势间接影响全球煤炭市场，进口煤价差预期上升；国内动力煤价格跟涨，数日内",
+          "detail": "中东紧张局势间接影响全球煤炭市场，进口煤价差预期上升；国内动力煤价格跟涨，数日内传导至电厂；现货电价跟涨，但受长协保供影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，现货电价跟涨；广东等地区现货电价对成本敏感，上",
+          "detail": "油气价格上涨导致煤电燃料成本上升，现货电价跟涨；广东等地区现货电价对成本敏感，上涨幅度较大"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "美国扣押与伊朗关联的加密货币资产",
+      "time": "2027-01-01 21:32",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3224643"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "美国对伊朗制裁加强，市场担忧伊朗出口受限，油价应声上涨；进口到岸平价上行，数日内",
+          "detail": "美国对伊朗制裁加强，市场担忧伊朗出口受限，油价应声上涨；进口到岸平价上行，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，现货电价跟涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "美国对伊朗制裁加强，市场担忧伊朗出口受限，进口LNG到岸成本上升；国内天然气价格",
+          "detail": "美国对伊朗制裁加强，市场担忧伊朗出口受限，进口LNG到岸成本上升；国内天然气价格跟涨，数日内传导至现货市场；煤电成本上升，现货电价跟涨"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "美国对伊朗制裁加强，市场担忧伊朗出口受限，进口煤价差预期上升；国内动力煤价格跟涨",
+          "detail": "美国对伊朗制裁加强，市场担忧伊朗出口受限，进口煤价差预期上升；国内动力煤价格跟涨，数日内传导至电厂；现货电价跟涨，但受长协保供影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，现货电价跟涨；广东等地区现货电价对成本敏感，上",
+          "detail": "油气价格上涨导致煤电燃料成本上升，现货电价跟涨；广东等地区现货电价对成本敏感，上涨幅度较大"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "油轮在阿曼苏哈尔港以北海域遭袭爆炸",
+      "time": "2027-01-01 16:20",
+      "source": "华尔街见闻",
+      "url": [
+        "https://wallstreetcn.com/livenews/3224610"
+      ],
+      "nature": "突发",
+      "impacts": {
+        "oil": {
+          "dir": "up",
+          "strength": "强",
+          "lag": "即时",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油轮袭击事件引发市场对全球原油供应担忧，油价应声上涨；进口到岸平价上行，数日内传",
+          "detail": "油轮袭击事件引发市场对全球原油供应担忧，油价应声上涨；进口到岸平价上行，数日内传导至国内原油；国内缓冲能力有限，煤电成本上升，现货电价跟涨"
+        },
+        "gas": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油轮袭击事件引发市场对全球油气供应担忧，进口LNG到岸成本上升；国内天然气价格跟",
+          "detail": "油轮袭击事件引发市场对全球油气供应担忧，进口LNG到岸成本上升；国内天然气价格跟涨，数日内传导至现货市场；煤电成本上升，现货电价跟涨"
+        },
+        "coal": {
+          "dir": "up",
+          "strength": "弱",
+          "lag": "数日",
+          "confidence": "低",
+          "priced_in": "部分",
+          "logic": "油轮袭击事件引发市场对全球煤炭供应担忧，进口煤价差预期上升；国内动力煤价格跟涨，",
+          "detail": "油轮袭击事件引发市场对全球煤炭供应担忧，进口煤价差预期上升；国内动力煤价格跟涨，数日内传导至电厂；现货电价跟涨，但受长协保供影响有限"
+        },
+        "power": {
+          "dir": "up",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "油气价格上涨导致煤电燃料成本上升，现货电价跟涨；广东等地区现货电价对成本敏感，上",
+          "detail": "油气价格上涨导致煤电燃料成本上升，现货电价跟涨；广东等地区现货电价对成本敏感，上涨幅度较大"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2019 沙特设施遇袭、OPEC+ 意外减产对油价的脉冲；2022 俄乌冲突推升 TTF 与进口 LNG 成本；2021 动力煤暴涨与保供限价；2021 全国电荒、煤价向电价的成本传导",
+      "trigger": "强化触发：供给进一步收紧 / 需求超预期 / 冲突升级",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    },
+    {
+      "title": "国家能源局煤炭司负责同志就《煤矿智能化建设指",
+      "time": "—",
+      "source": "CCTD",
+      "url": [
+        "https://www.cctd.com.cn/show-26-258765-1.html"
+      ],
+      "nature": "确认",
+      "impacts": {
+        "oil": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "即时",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件内容未涉及油气市场，对国内原油价格影响有限",
+          "detail": "事件内容未涉及油气市场，对国内原油价格影响有限"
+        },
+        "gas": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件内容未涉及天然气市场，对国内天然气价格影响有限",
+          "detail": "事件内容未涉及天然气市场，对国内天然气价格影响有限"
+        },
+        "coal": {
+          "dir": "down",
+          "strength": "中",
+          "lag": "数日",
+          "confidence": "中",
+          "priced_in": "部分",
+          "logic": "煤矿智能化建设有助于提高煤炭生产效率，长期看可能降低煤炭价格；但短期内对煤炭价格",
+          "detail": "煤矿智能化建设有助于提高煤炭生产效率，长期看可能降低煤炭价格；但短期内对煤炭价格影响有限"
+        },
+        "power": {
+          "dir": "flat",
+          "strength": "—",
+          "lag": "数日",
+          "confidence": "—",
+          "priced_in": "—",
+          "logic": "事件内容未涉及电力市场，对电力价格影响有限",
+          "detail": "事件内容未涉及电力市场，对电力价格影响有限"
+        }
+      },
+      "chain": "事件改变供需与预期 → 经进口到岸平价 / 汇率 / 海运费 → 国内油气价格 → 能源替代与预期 → 煤电度电燃料成本 → 广东等国内现货电价。",
+      "analogy": "历史类比：2021 动力煤暴涨与保供限价",
+      "trigger": "强化触发：供给恢复 / 需求转弱 / 风险缓和",
+      "falsify": "证伪：官方澄清，或库存 / 运费 / 现货价出现反向变化。"
+    }
+  ],
+  "brief": {
+    "core_points": [
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "伊朗油轮爆炸，地缘风险升温",
+        "net": {
+          "oil": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "coal": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "中国保供活动启动，天然气市场稳定",
+        "net": {
+          "oil": {
+            "dir": "flat",
+            "label": "▲平"
+          },
+          "gas": {
+            "dir": "down",
+            "label": "▼弱"
+          },
+          "coal": {
+            "dir": "down",
+            "label": "▼弱"
+          },
+          "power": {
+            "dir": "flat",
+            "label": "▲平"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "特朗普与以色列磋商伊朗问题，地缘风险加剧",
+        "net": {
+          "oil": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "gas": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "coal": {
+            "dir": "up",
+            "label": "▲强"
+          },
+          "power": {
+            "dir": "up",
+            "label": "▲强"
+          }
+        }
+      },
+      {
+        "tag": "国内原油|地缘|国内煤炭|国内天然气|宏观|政策",
+        "text": "印度取消柴油出口关税，全球供应增加",
+        "net": {
+          "oil": {
+            "dir": "down",
+            "label": "▼弱"
+          },
+          "gas": {
+            "dir": "down",
+            "label": "▼弱"
+          },
+          "coal": {
+            "dir": "down",
+            "label": "▼弱"
+          },
+          "power": {
+            "dir": "down",
+            "label": "▼弱"
+          }
+        }
+      }
+    ],
+    "factor_board": [
+      {
+        "name": "地缘政治与制裁",
+        "chip": "偏多 · 强",
+        "pos": "left",
+        "width": "41%",
+        "desc": "伊朗油轮爆炸，地缘风险升温"
+      },
+      {
+        "name": "宏观金融",
+        "chip": "偏空 · 中",
+        "pos": "right",
+        "width": "41%",
+        "desc": "印度取消柴油出口关税，全球供应增加"
+      },
+      {
+        "name": "供需库存",
+        "chip": "中性 · 弱",
+        "pos": "center",
+        "width": "18%",
+        "desc": "中国保供活动启动，天然气市场稳定"
+      },
+      {
+        "name": "天气季节",
+        "chip": "中性 · 弱",
+        "pos": "left",
+        "width": "41%",
+        "desc": "特朗普与以色列磋商伊朗问题，地缘风险加剧"
+      },
+      {
+        "name": "中国政策与电力规则",
+        "chip": "中性 · 弱",
+        "pos": "right",
+        "width": "41%",
+        "desc": "特朗普与以色列磋商伊朗问题，地缘风险加剧"
+      },
+      {
+        "name": "替代能源与基础设施",
+        "chip": "中性 · 弱",
+        "pos": "center",
+        "width": "18%",
+        "desc": "中国保供活动启动，天然气市场稳定"
+      }
+    ],
+    "summary_rows": [
+      {
+        "event": "伊朗油轮爆炸",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "地缘风险升温"
+      },
+      {
+        "event": "中国保供活动",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "coal": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "power": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "note": "天然气市场稳定"
+      },
+      {
+        "event": "特朗普与以色列磋商",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "地缘风险加剧"
+      },
+      {
+        "event": "印度取消柴油出口关税",
+        "oil": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "gas": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "coal": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "power": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "note": "全球供应增加"
+      },
+      {
+        "event": "伊朗油轮爆炸",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "地缘风险升温"
+      },
+      {
+        "event": "中国保供活动",
+        "oil": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "gas": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "coal": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "power": {
+          "txt": "▲平",
+          "cls": "flat"
+        },
+        "note": "天然气市场稳定"
+      },
+      {
+        "event": "特朗普与以色列磋商",
+        "oil": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "gas": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "coal": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "power": {
+          "txt": "▲强",
+          "cls": "up"
+        },
+        "note": "地缘风险加剧"
+      },
+      {
+        "event": "印度取消柴油出口关税",
+        "oil": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "gas": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "coal": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "power": {
+          "txt": "▼弱",
+          "cls": "down"
+        },
+        "note": "全球供应增加"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "国内原油 · INE SC",
+        "current": "当前价",
+        "rows": [
+          {
+            "label": "基准 50%",
+            "label_cls": "n",
+            "range": "一句话",
+            "range_cls": "",
+            "trigger": "≤20字"
+          },
+          {
+            "label": "上行 25%",
+            "label_cls": "b",
+            "range": "...",
+            "range_cls": "up",
+            "trigger": "..."
+          },
+          {
+            "label": "下行 25%",
+            "label_cls": "s",
+            "range": "...",
+            "range_cls": "down",
+            "trigger": "..."
+          }
+        ]
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "9/18-19",
+        "body": "未来1-3天数据/会议/天气",
+        "sub": "≤12字"
+      }
+    ],
+    "main_risks": [
+      "伊朗地缘风险升温",
+      "全球供应增加",
+      "中国保供活动启动",
+      "特朗普与以色列磋商"
+    ]
+  },
+  "pending": [
+    {
+      "key": "关于开展2027年1月安平管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC16",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月安平管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261231/10629.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展张应站管道天然气竞价采购交易的公告",
+      "item": {
+        "id": "CNC17",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展张应站管道天然气竞价采购交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261231/10628.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展安平管道天然气竞价采购交易的公告",
+      "item": {
+        "id": "CNC18",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展安平管道天然气竞价采购交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261230/10624.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展管道天然气采购挂牌报价专场交易的公告",
+      "item": {
+        "id": "CNC19",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展管道天然气采购挂牌报价专场交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261230/10622.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
+      "item": {
+        "id": "CNC22",
+        "time": "—",
+        "source": "上海石油天然气交易中心",
+        "title": "关于开展2027年1月潜江压气站管道天然气竞价交易的公告",
+        "summary": "",
+        "url": "http://www.shpgx.com/html/jygg/20261229/10618.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "oilpricesjump57%astrumpweighsnewiranstrikes",
+      "item": {
+        "id": "INTL08",
+        "time": "Thu, 31 Dec 2026 03:28:00 -0600",
+        "source": "OilPrice",
+        "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+        "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "willtheiranwarendin2027whyexpertsseeaprolongedstandoff",
+      "item": {
+        "id": "INTL14",
+        "time": "Fri, 01 Jan 2027 08:05:30 GMT",
+        "source": "CNBC 能源",
+        "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+        "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "印度取消柴油出口关税彭博",
+      "item": {
+        "id": "INTL17",
+        "time": "2027-01-01 19:57",
+        "source": "华尔街见闻",
+        "title": "印度取消柴油出口关税。（彭博）",
+        "summary": "印度取消柴油出口关税。（彭博）",
+        "url": "https://wallstreetcn.com/livenews/3224637",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "俄国防部停火期间乌军违规超4000次",
+      "item": {
+        "id": "INTL21",
+        "time": "2027-01-01 19:01",
+        "source": "华尔街见闻",
+        "title": "俄国防部：停火期间乌军违规超4000次",
+        "summary": "当地时间2027年1月1日午间，俄罗斯国防部通报称，2026年12月31日0时01分新年停火实施起至2027年1月1日通报时，乌方共违反停火制度4007次，包括实施导弹袭击1次，使用无人机3840架，投弹431次，炮击162次，以及向俄军阵地发起攻击4次。\n\n目前，乌克兰方面对此暂无回应。（央视）",
+        "url": "https://wallstreetcn.com/livenews/3224629",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗否认向古巴提供无人机和进攻性武器",
+      "item": {
+        "id": "INTL22",
+        "time": "2027-01-01 18:53",
+        "source": "华尔街见闻",
+        "title": "伊朗否认向古巴提供无人机和进攻性武器",
+        "summary": "伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。",
+        "url": "https://wallstreetcn.com/livenews/3224628",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗将举行地区国家外长会议",
+      "item": {
+        "id": "INTL24",
+        "time": "2027-01-01 17:31",
+        "source": "华尔街见闻",
+        "title": "伊朗将举行地区国家外长会议",
+        "summary": "伊朗外交部发言人巴加埃1月1日说，伊朗将于近日在首都德黑兰举行地区国家外长会议，旨在推动地区内部对话、增进互信，共同应对威胁和挑战。",
+        "url": "https://wallstreetcn.com/livenews/3224620",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "特朗普称没听说伊朗多地爆炸",
+      "item": {
+        "id": "INTL27",
+        "time": "2027-01-01 15:46",
+        "source": "华尔街见闻",
+        "title": "特朗普称没听说伊朗多地爆炸",
+        "summary": "当地时间12月31日晚至次日凌晨，有报道称伊朗南部包括阿巴斯港在内的多地传出爆炸声。但美国、伊朗均否认当晚美军实施空袭行动。美国总统特朗普当晚在佛罗里达州海湖庄园被记者问及此事，称自己“没听说此事”，还称目前“没有迫在眉睫的行动”，“但伊朗确实行为不端”。（CCTV国际时讯）",
+        "url": "https://wallstreetcn.com/livenews/3224607",
+        "category": "地缘政治与制裁",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "冶金煤产能仍约束价稳非需求",
+      "item": {
+        "id": "CNC01",
+        "time": "—",
+        "source": "CCTD",
+        "title": "冶金煤：产能仍约束 价稳非需求",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-358-258748-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "1120元吨动力煤高点已近",
+      "item": {
+        "id": "CNC02",
+        "time": "—",
+        "source": "CCTD",
+        "title": "[1120元/吨！动力煤高点已近？]",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-42-258707-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "行情未至预期先明cctd港口动力煤7天情绪指",
+      "item": {
+        "id": "CNC03",
+        "time": "—",
+        "source": "CCTD",
+        "title": "[行情未至，预期先明——CCTD港口动力煤7天情绪指]",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258394-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "2027年度全国煤炭交易会",
+      "item": {
+        "id": "CNC05",
+        "time": "—",
+        "source": "CCTD",
+        "title": "2027年度全国煤炭交易会",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=843",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "cctd港口动力煤7天情绪指数正式发布",
+      "item": {
+        "id": "CNC06",
+        "time": "—",
+        "source": "CCTD",
+        "title": "CCTD港口动力煤7天情绪指数正式发布",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=651&id=258353",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "换不起停不得煤炭运销老系统有第三条路",
+      "item": {
+        "id": "CNC07",
+        "time": "—",
+        "source": "CCTD",
+        "title": "换不起、停不得：煤炭运销老系统有第三条路！",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-257984-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "煤矿智能化迭代升级路线图和任务书出炉",
+      "item": {
+        "id": "CNC08",
+        "time": "—",
+        "source": "CCTD",
+        "title": "煤矿智能化迭代升级“路线图”和“任务书”出炉",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-176-258766-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "商务部上周全国煤炭价格小幅波动",
+      "item": {
+        "id": "CNC10",
+        "time": "—",
+        "source": "CCTD",
+        "title": "商务部：上周全国煤炭价格小幅波动",
+        "summary": "",
+        "url": "https://www.cctd.com.cn/show-361-258761-1.html",
+        "category": "中国煤与电",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "当地时间1月1日晚伊朗亚兹德省危机管理总局表示一架隶属于警察部门的直升机于当地时间16时20分左右在亚兹德省一山区失踪亚兹德省副省长表示失踪直升机上共有",
+      "item": {
+        "id": "FL02",
+        "time": "2027-01-02 02:01:51",
+        "source": "新浪7×24",
+        "title": "当地时间1月1日晚，伊朗亚兹德省危机管理总局表示，一架隶属于警察部门的直升机于当地时间16时20分左右在亚兹德省一山区失踪。亚兹德省副省长表示，失踪直升机上共有",
+        "summary": "【伊朗一架警用直升机失踪 机上载有3人】当地时间1月1日晚，伊朗亚兹德省危机管理总局表示，一架隶属于警察部门的直升机于当地时间16时20分左右在亚兹德省一山区失踪。亚兹德省副省长表示，失踪直升机上共有三人，救援队和军方正在相关飞行航线区域展开搜寻，但受天气状况以及地形崎岖、难以进入等因素影响，搜寻工作尚未取得进展。（央视新闻）",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmx5151981.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "市场消息一名美国官员表示尽管正值元旦假期特朗普预计将于周五再次召集其最高国家安全团队开会讨论伊朗问题",
+      "item": {
+        "id": "FL04",
+        "time": "2027-01-02 01:35:22",
+        "source": "新浪7×24",
+        "title": "市场消息：一名美国官员表示，尽管正值元旦假期，特朗普预计将于周五再次召集其最高国家安全团队开会讨论伊朗问题。",
+        "summary": "市场消息：一名美国官员表示，尽管正值元旦假期，特朗普预计将于周五再次召集其最高国家安全团队开会讨论伊朗问题。",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmt9507650.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "英国外交部表示因安全形势英国已暂时撤出驻伊朗大使馆的全部工作人员并称这是预防性措施英国驻德黑兰大使馆将继续远程办公英国仍建议不要前往伊朗",
+      "item": {
+        "id": "FL07",
+        "time": "2027-01-02 01:28:49",
+        "source": "新浪7×24",
+        "title": "英国外交部表示，因安全形势，英国已暂时撤出驻伊朗大使馆的全部工作人员，并称这是预防性措施。英国驻德黑兰大使馆将继续远程办公。英国仍建议不要前往伊朗。",
+        "summary": "英国外交部表示，因安全形势，英国已暂时撤出驻伊朗大使馆的全部工作人员，并称这是预防性措施。英国驻德黑兰大使馆将继续远程办公。英国仍建议不要前往伊朗。",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmw0085859.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "伊朗媒体报道初步报告显示一架直升机在亚兹德省梅赫里兹偏远山区失踪",
+      "item": {
+        "id": "FL09",
+        "time": "2027-01-02 00:49:56",
+        "source": "新浪7×24",
+        "title": "伊朗媒体报道：初步报告显示，一架直升机在亚兹德省梅赫里兹偏远山区失踪。",
+        "summary": "伊朗媒体报道：初步报告显示，一架直升机在亚兹德省梅赫里兹偏远山区失踪。",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9618145.d.html",
+        "category": "国内快讯/地缘宏观",
+        "raw_price": null
+      },
+      "attempts": 0
+    },
+    {
+      "key": "美国的橱柜和浴室柜关税将提高一倍至50%",
+      "item": {
+        "id": "INTL28",
+        "time": "2027-01-01 15:25",
+        "source": "华尔街见闻",
+        "title": "美国的橱柜和浴室柜关税将提高一倍至50%",
+        "summary": "美国对进口橱柜和浴室柜征收的关税定于1月1日翻倍至50%，比原定时间晚一年。某些软体木制品的关税将从25%提高到30%。",
+        "url": "https://wallstreetcn.com/livenews/3224604",
+        "category": "宏观金融",
+        "raw_price": null
+      },
+      "attempts": 0
+    }
+  ]
+}
